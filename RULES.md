@@ -29,7 +29,7 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 17. Evaluate component categories against product evidence and approved scope.
 18. Build only relevant components.
 19. Do not create `Not Applicable` components or empty placeholders.
-20. Report omitted components and explain the reason to the human executor.
+20. Report omitted components and explain the reason to the human executor. Show the list before research approval and omit only what the owner agrees to leave out; anything the owner does not agree to omit stays in scope.
 21. Do not create variants merely to inflate coverage.
 22. Do not create arbitrary component properties. Every property must have a clear user need and predictable effect.
 

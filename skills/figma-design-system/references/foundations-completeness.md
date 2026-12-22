@@ -28,7 +28,7 @@ Named `Group/Level/Weight`:
 | Label | Large, Medium, Small |
 | Link | Large, Medium, Small |
 
-Each level has Light, Regular, Medium, SemiBold and Bold. A weight the font does not offer is listed as a limitation, not silently dropped. Brand-specific groups are added as needed. Font family, size, line height, weight and letter spacing are variables bound to the styles. Check every required language renders.
+Each level has Light, Regular, Medium, SemiBold and Bold. A weight the font does not offer is listed as a limitation, not silently dropped. Add a brand-specific group (for example, one for collection names) only if the owner asks for it. Font family, size, line height, weight and letter spacing are variables bound to the styles. Check every required language renders.
 
 ## Other foundations
 - Spacing and size scales, radius, border width, breakpoints and grid styles.

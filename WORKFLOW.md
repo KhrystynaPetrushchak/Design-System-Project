@@ -61,7 +61,7 @@ Do not start detailed design-system construction until approved.
 - Component relevance assessment and initial omissions report.
 
 ### Gate 2 — Research approval
-Present the evidence, gaps, inferred patterns, proposed interpretations, component categories likely to be relevant, and a one-page outline of the planned token and text style structure. Obtain approval before defining Foundations.
+Present the evidence, gaps, inferred patterns, proposed interpretations, component categories likely to be relevant, a one-page outline of the planned token and text style structure, and the list of components that would be left out, with reasons. Ask the owner which of them to omit and omit only those they agree to. Obtain approval before defining Foundations.
 
 ## Phase 3 — Foundations and token architecture
 

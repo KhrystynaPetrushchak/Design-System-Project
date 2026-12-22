@@ -12,7 +12,7 @@
 - [ ] Verified/Inferred/Proposed/Unknown labels are accurate.
 - [ ] No competitor-derived brand attributes.
 - [ ] No unapproved proposals implemented.
-- [ ] Omitted components have reasons.
+- [ ] Omitted components have reasons, and the owner agreed to each omission before research approval.
 
 ## Completeness (see foundations-completeness.md)
 - [ ] Every colour family has its full scale; status families exist.

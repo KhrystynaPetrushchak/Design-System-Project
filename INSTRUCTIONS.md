@@ -204,7 +204,7 @@ Provide a section for token documentation, export mapping, source register, deci
 
 Review the complete category inventory in `skills/figma-design-system/references/component-guidelines.md`. Evaluate each category for relevance to the product. Build only relevant components within approved scope.
 
-Do not create empty placeholders or `Not Applicable` components. Instead, maintain an **Omitted Components & Rationale** report for the human executor, listing:
+Do not create empty placeholders or `Not Applicable` components. Instead, maintain an **Omitted Components & Rationale** report for the human executor, shown before research approval so that only components the owner agrees to leave out are omitted, listing:
 - Component/category not created.
 - Reason (not evidenced, not needed by product, out of scope, duplicate, or blocked by missing decision).
 - Evidence or reasoning.
