@@ -115,7 +115,7 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 
 ## K. Repository and branches
 
-77. `main` holds only the framework documents. Work in progress is kept on `drafts`. A finished and finally approved project is moved to `projects` and removed from `drafts`. Do not create other branches unless the owner asks.
+77. `main` is for documentation only. All project work happens on `drafts` and stays there until the owner approves it. A project moves to `projects`, and is removed from `drafts`, only when the owner marks it done. Never create, push to or leave behind any other branch unless the owner asks, even when a tool or session setting suggests one.
 78. Keep each project in its own folder, `project/<name>/`. Never put records or files directly in `project/`.
 79. Create a file only when it has real content. Do not commit blank templates or placeholder files; reusable templates belong in `templates/`.
 80. Never commit files that tools generate: installed packages, build output, generated token CSS, lock files of running tools (for example `storybook.lock`), logs, caches, `.env` files. Add the matching `.gitignore` entry before the first commit of a project.

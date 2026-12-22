@@ -47,6 +47,10 @@ When the user asks to start a new project:
 
 If multiple independent answers are needed, gather them in one concise Discovery questionnaire. Allow partial answers where possible and identify unresolved blockers.
 
+## Repository and branches
+
+Before any commit, read `RULES.md` section K. In short: `main` is documentation only, project work happens on `drafts`, finished projects approved by the owner move to `projects`, and no other branches are created.
+
 ## Project state
 
 Maintain a project state document at `project/<name>/PROJECT-STATE.md`. Create it after Discovery begins. Track:
