@@ -4,7 +4,7 @@ Status: approved by Khris at Gate 3, 2026-12-22. Version 0.1 was returned with c
 
 - Canonical tokens: `tokens/*.tokens.json`
 - Lookup table of every semantic token: `TOKEN-INDEX.md`
-- Figma: "TSVIT DESIGN SYSTEM", pages Cover and 🎨 Foundations
+- Figma: "TSVIT DESIGN SYSTEM", pages 🌸 Cover and 🎨 Foundations (divider pages named `-` between all pages; the Cover canvas colour matches the cover)
 
 ## Structure
 Reorganised on 2026-12-22 to the collection layout Khris showed.
