@@ -9,3 +9,4 @@
 | D5 | Core breadth, one light theme with wine-red sections | Approved | Owner answer | Khris | 2026-12-22 | Whole system |
 | D6 | Discovery approved (Gate 1) | Approved | Owner decision card | Khris | 2026-12-22 | Whole project |
 | D7 | Logo is the "Logo" frame in the brand file | Approved | Owner pointed to it | Khris | 2026-12-22 | Logo |
+| D8 | Research and the list of 24 components approved (Gate 2) | Approved | Owner decision card | Khris | 2026-12-22 | Component scope |

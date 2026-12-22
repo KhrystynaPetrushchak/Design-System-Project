@@ -1,6 +1,6 @@
 # Research — TSVIT Lingerie
 
-Status: submitted for Gate 2 approval, 2026-12-22. Gate 1 approved by Khris, 2026-12-22.
+Status: approved by Khris (Gate 2), 2026-12-22. Gate 1 approved by Khris, 2026-12-22.
 Main source: S6, the owner's Figma file "TSVIT - Main". All pages were inventoried. Order stories, brand board, website concept, certificate and a product story were also inspected as images.
 
 ## Evidence map
