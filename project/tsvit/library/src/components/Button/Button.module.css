@@ -1,0 +1,179 @@
+.button {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--tsvit-radius-control-default);
+  cursor: pointer;
+  gap: var(--tsvit-button-gap);
+  white-space: nowrap;
+}
+.small {
+  height: var(--tsvit-button-size-small-height);
+  padding-inline: var(--tsvit-button-size-small-padding-inline);
+}
+.small svg {
+  width: var(--tsvit-button-size-small-icon);
+  height: var(--tsvit-button-size-small-icon);
+}
+.medium {
+  height: var(--tsvit-button-size-medium-height);
+  padding-inline: var(--tsvit-button-size-medium-padding-inline);
+}
+.medium svg {
+  width: var(--tsvit-button-size-medium-icon);
+  height: var(--tsvit-button-size-medium-icon);
+}
+.large {
+  height: var(--tsvit-button-size-large-height);
+  padding-inline: var(--tsvit-button-size-large-padding-inline);
+}
+.large svg {
+  width: var(--tsvit-button-size-large-icon);
+  height: var(--tsvit-button-size-large-icon);
+}
+
+.button:focus-visible {
+  outline: var(--tsvit-border-width-focus-ring) solid var(--tsvit-button-focus-ring);
+  outline-offset: var(--tsvit-border-width-focus-offset);
+}
+.wine:focus-visible {
+  outline-color: var(--tsvit-button-focus-ring-inverse);
+}
+.button:disabled {
+  cursor: not-allowed;
+}
+.button[aria-busy='true'] {
+  cursor: progress;
+}
+/* Small and medium controls still offer a 44px hit area. */
+.button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, var(--tsvit-size-touch-target-min));
+  height: max(100%, var(--tsvit-size-touch-target-min));
+  transform: translate(-50%, -50%);
+}
+.spinner {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+.secondary {
+  border: var(--tsvit-border-width-line-default) solid;
+}
+.light.primary {
+  background: var(--tsvit-button-primary-bg-default);
+  color: var(--tsvit-button-primary-text-default);
+}
+.light.primary:hover:not(:disabled) {
+  background: var(--tsvit-button-primary-bg-hover);
+  color: var(--tsvit-button-primary-text-hover);
+}
+.light.primary:active:not(:disabled) {
+  background: var(--tsvit-button-primary-bg-pressed);
+  color: var(--tsvit-button-primary-text-pressed);
+}
+.light.primary:disabled:not([aria-busy='true']) {
+  background: var(--tsvit-button-primary-bg-disabled);
+  color: var(--tsvit-button-primary-text-disabled);
+}
+.light.secondary {
+  background: var(--tsvit-button-secondary-bg-default);
+  color: var(--tsvit-button-secondary-text-default);
+  border-color: var(--tsvit-button-secondary-border-default);
+}
+.light.secondary:hover:not(:disabled) {
+  background: var(--tsvit-button-secondary-bg-hover);
+  color: var(--tsvit-button-secondary-text-hover);
+  border-color: var(--tsvit-button-secondary-border-hover);
+}
+.light.secondary:active:not(:disabled) {
+  background: var(--tsvit-button-secondary-bg-pressed);
+  color: var(--tsvit-button-secondary-text-pressed);
+  border-color: var(--tsvit-button-secondary-border-pressed);
+}
+.light.secondary:disabled:not([aria-busy='true']) {
+  background: var(--tsvit-button-secondary-bg-disabled);
+  color: var(--tsvit-button-secondary-text-disabled);
+  border-color: var(--tsvit-button-secondary-border-disabled);
+}
+.light.tertiary {
+  background: transparent;
+  color: var(--tsvit-button-tertiary-text-default);
+}
+.light.tertiary:hover:not(:disabled) {
+  background: var(--tsvit-button-tertiary-bg-hover);
+  color: var(--tsvit-button-tertiary-text-hover);
+}
+.light.tertiary:active:not(:disabled) {
+  background: var(--tsvit-button-tertiary-bg-pressed);
+  color: var(--tsvit-button-tertiary-text-pressed);
+}
+.light.tertiary:disabled:not([aria-busy='true']) {
+  background: transparent;
+  color: var(--tsvit-button-tertiary-text-disabled);
+}
+.wine.primary {
+  background: var(--tsvit-button-on-wine-primary-bg-default);
+  color: var(--tsvit-button-on-wine-primary-text-default);
+}
+.wine.primary:hover:not(:disabled) {
+  background: var(--tsvit-button-on-wine-primary-bg-hover);
+  color: var(--tsvit-button-on-wine-primary-text-hover);
+}
+.wine.primary:active:not(:disabled) {
+  background: var(--tsvit-button-on-wine-primary-bg-pressed);
+  color: var(--tsvit-button-on-wine-primary-text-pressed);
+}
+.wine.primary:disabled:not([aria-busy='true']) {
+  background: var(--tsvit-button-on-wine-primary-bg-disabled);
+  color: var(--tsvit-button-on-wine-primary-text-disabled);
+}
+.wine.secondary {
+  background: transparent;
+  color: var(--tsvit-button-on-wine-secondary-text-default);
+  border-color: var(--tsvit-button-on-wine-secondary-border-default);
+}
+.wine.secondary:hover:not(:disabled) {
+  background: var(--tsvit-button-on-wine-secondary-bg-hover);
+  color: var(--tsvit-button-on-wine-secondary-text-hover);
+  border-color: var(--tsvit-button-on-wine-secondary-border-hover);
+}
+.wine.secondary:active:not(:disabled) {
+  background: var(--tsvit-button-on-wine-secondary-bg-pressed);
+  color: var(--tsvit-button-on-wine-secondary-text-pressed);
+  border-color: var(--tsvit-button-on-wine-secondary-border-pressed);
+}
+.wine.secondary:disabled:not([aria-busy='true']) {
+  background: transparent;
+  color: var(--tsvit-button-on-wine-secondary-text-disabled);
+  border-color: var(--tsvit-button-on-wine-secondary-border-disabled);
+}
+.wine.tertiary {
+  background: transparent;
+  color: var(--tsvit-button-on-wine-tertiary-text-default);
+}
+.wine.tertiary:hover:not(:disabled) {
+  background: var(--tsvit-button-on-wine-tertiary-bg-hover);
+  color: var(--tsvit-button-on-wine-tertiary-text-hover);
+}
+.wine.tertiary:active:not(:disabled) {
+  background: var(--tsvit-button-on-wine-tertiary-bg-pressed);
+  color: var(--tsvit-button-on-wine-tertiary-text-pressed);
+}
+.wine.tertiary:disabled:not([aria-busy='true']) {
+  background: transparent;
+  color: var(--tsvit-button-on-wine-tertiary-text-disabled);
+}

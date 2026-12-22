@@ -1,6 +1,6 @@
 # Storybook plan — TSVIT Lingerie
 
-Status: **waiting for approval (Gate 5). No code has been written.** Everything here is Proposed.
+Status: **approved by the owner on 2026-12-22 (Gate 5).** Code is in `library/`.
 
 ## Stack
 No frontend codebase exists for TSVIT, so this is a recommendation.

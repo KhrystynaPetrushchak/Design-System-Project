@@ -27,3 +27,4 @@
 | D23 | Components in one row of columns with title banners (replaces D19 rows and overviews) | Requested | Owner message and example | Khris | 2026-12-22 | Components page |
 | D24 | Handoff page rebuilt as one sheet per component | Requested | Owner message and example | Khris | 2026-12-22 | Handoff page |
 | D25 | Final Figma file approved (Gate 4) | Approved | Owner decision card | Khris | 2026-12-22 | Figma file |
+| D26 | Storybook plan approved (Gate 5) | Approved | Owner decision card | Khris | 2026-12-22 | library/ |
