@@ -49,7 +49,7 @@ If multiple independent answers are needed, gather them in one concise Discovery
 
 ## Project state
 
-Maintain a project state document at `project/PROJECT-STATE.md`. Create it after Discovery begins. Track:
+Maintain a project state document at `project/<name>/PROJECT-STATE.md`. Create it after Discovery begins. Track:
 
 - Project name and product URLs.
 - Selected platform(s).

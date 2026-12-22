@@ -12,6 +12,16 @@ A Claude Code project framework for researching an existing product, creating an
 
 Read `CLAUDE.md` first. It is the entry point and delegates detailed requirements to `INSTRUCTIONS.md`, `RULES.md`, `WORKFLOW.md`, and the two Skills.
 
+## Branches
+
+| Branch | Holds |
+|---|---|
+| `main` | The framework documents only |
+| `drafts` | Projects in progress, each in `project/<name>/` |
+| `projects` | Finished, approved projects |
+
+The rules for what may be committed are in `RULES.md`, section K.
+
 ## Important
 
 - This framework does not itself install or configure MCP servers.
