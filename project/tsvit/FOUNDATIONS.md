@@ -15,7 +15,7 @@ Reorganised on 2026-12-22 to the collection layout Khris showed.
 | 🎨 Color / Semantic | `color-semantic` | Colour roles | Light | 149 |
 | 📐 Spacing | `spacing` | Spacing, sizes, shape, grid, motion, layers | Mobile, Desktop | 93 |
 | 🔤 Typography | `typography` | Font values, text metrics, font per language | Mobile EN, Desktop EN, Mobile UA, Desktop UA | 115 |
-| 🧩 Components | `components` | Component tokens, added with each component group | Light | 316 |
+| 🧩 Components | `components` | Component tokens, added with each component group | Light | 351 |
 
 In Figma the raw values inside Spacing and Typography sit in a `primitive/` group. There are 105 text styles (`text-styles`), 3 elevation effect styles and 3 grid styles.
 

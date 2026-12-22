@@ -31,7 +31,7 @@ Every style exists on light and on wine backgrounds. Heights: Large 56, Medium 4
 | Text and icon contrast, 258 enabled variants | All pass |
 | Component tokens in Figma compared with JSON | Identical (155 tokens) |
 
-## Category 2: Inputs (waiting for approval)
+## Category 2: Inputs (approved 2026-12-22)
 
 23 spec sheets and 1,065 variants in the Inputs section.
 
@@ -68,3 +68,34 @@ Every style exists on light and on wine backgrounds. Heights: Large 56, Medium 4
 | Component tokens in Figma compared with JSON | Identical (316 tokens) |
 
 Icon and border contrast and keyboard behaviour are not tested yet. The last is for Storybook.
+
+## Category 3: Navigation (waiting for approval)
+
+16 spec sheets and 508 variants in the Navigation section.
+
+| Component | Types | States or variants |
+|---|---|---|
+| Header, Footer | Desktop, Mobile | Light, Wine |
+| Mobile menu, Sidebar, Logo | one each | Light, Wine |
+| Bottom tab bar | four selected destinations | Light, Wine |
+| Tabs, Breadcrumbs, Pagination | 2 to 4 tabs; 2, 3, collapsed levels; first, middle, last page | Light, Wine |
+| Nav item, Menu item, Tab | Top/Side, Link/Expandable, Text/Count | Default, Hover, Pressed, Focus, Selected, Disabled |
+| Page number | Number | same |
+| Bottom tab item | Home, Search, Saved, Bag | Default, Hover, Pressed, Focus, Selected |
+| Breadcrumb item, Language switch | Link/Current, UA/EN | Default, Hover, Pressed, Focus |
+
+Destination names and footer links are Proposed. The no returns notice comes from the brand's published order rules.
+
+### For implementation
+- The current page uses `aria-current="page"` and a bar, not colour alone.
+- Tabs use the tab list pattern with arrow keys. The mobile menu traps focus and closes on Escape.
+- Controls smaller than 44px need a 44px hit area in code.
+
+### Checks run
+| Check | Result |
+|---|---|
+| Unlinked colours or unstyled text in the Navigation section | None |
+| Text contrast, 688 enabled text layers | All 4.5:1 or higher |
+| Component tokens in Figma compared with JSON | Identical (351 tokens) |
+
+Icon and border contrast and keyboard behaviour are not tested yet.

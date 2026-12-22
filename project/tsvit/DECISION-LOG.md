@@ -17,3 +17,4 @@
 | D13 | Components are laid out as the owner's example spec and grouped in category sections | Approved | Owner message and example | Khris | 2026-12-22 | All components |
 | D14 | Figma pages renamed with emoji and "-" divider pages; Cover canvas matches the cover colour | Approved | Owner message and screenshot | Khris | 2026-12-22 | Figma file, generator docs |
 | D15 | Actions components approved after the owner's own edits to the section; its overview is the model for every category | Approved | Owner message | Khris | 2026-12-22 | Component sections |
+| D16 | Inputs components approved | Approved | Owner decision card | Khris | 2026-12-22 | Inputs section |
