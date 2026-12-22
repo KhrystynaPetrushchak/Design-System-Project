@@ -1,49 +1,67 @@
 # Discovery — TSVIT Lingerie
 
-Status: draft, awaiting owner answers. Gate 1 has not been approved.
+Status: owner answers received 2026-12-22. Submitted for Gate 1 approval.
 Labels follow `INSTRUCTIONS.md` 3.3: Verified, Inferred, Proposed, Unknown.
 
 ## Project overview
 - Product: TSVIT Lingerie, a clothing brand selling lingerie (Verified, S1)
-- Official URL: https://www.instagram.com/tsvit_lingerie/ (Verified, S1). Website: Unknown, none is shown in the profile and one web search found none.
+- Official URL: https://www.instagram.com/tsvit_lingerie/ (Verified, S1). Website: no live site found. Two desktop website concept frames exist in the brand file (S6).
 - Positioning: "Ти — головна героїня. Одягайся відповідно. Розкішна білизна. Без вибачень." (Verified, S1)
 - Ordering: through Instagram Direct (Verified, S1)
-- Project owner and approver: Khris (approver role to be confirmed)
+- Project owner and approver: Khris (assumed; stated to the owner and not contradicted)
 
 ## Platforms
-Unknown. Owner to select: Web Desktop, Web Mobile, iOS, Android, or other (for example social media templates).
+- [x] Web Mobile (first)
+- [x] Web Desktop
+- [ ] iOS, Android: out of scope
+
+Approved purpose: an online shop.
 
 ## Product and audience
-- Primary and secondary users, goals, pain points, research: Unknown
-- Critical journeys: Unknown. Only "see a post, order in Direct" is evidenced.
-- Languages: Ukrainian in the bio, English in campaign graphics and most collection names (Verified, S1, S2, S4). Required interface languages: Unknown
+- Primary users: women aged about 18 to 50, successful, confident and well paid, who want to feel sexy and confident every day (Verified, owner)
+- Secondary users, research, pain points: Unknown
+- Critical journeys: Proposed as browse collections, view a product, choose a size, add to basket, check out. The concept frames evidence favourites, account and basket.
+- Interface languages: Ukrainian and English (Verified, owner)
 
 ## Brand observations
 
 ### Colour
-Screenshots were taken on a wide-gamut display, so sampled values were converted to sRGB using the embedded colour profile. Instagram compression also applies. Treat the hex values as close readings, not official brand values. The roles are Inferred.
+The brand file (S6, sRGB) is authoritative. It replaces the earlier screenshot readings, which agreed with it closely.
 
-| Observed in | Raw pixel | sRGB | Contrast with white |
-|---|---|---|---|
-| Profile picture background | #32040F | #37000E | 18.0 |
-| "YOU" highlight cover | #440816 | #4B0015 | 16.0 |
-| Collection and "Say yes" post background | #510E1A | #590418 | 14.4 |
-| Sale post background | #741424 | #7F0021 | 10.9 |
-| Large wordmark | #741522 | #7F021F | 10.9 |
-| Sale lettering accent | #D6364A | #E91A45 | 4.5 (rounded, verify before use for text) |
-| Aura product card background | #F3F4F0 | #F3F4F0 | 1.1 |
-| Top of the "Sea Sex Sun" gradient | #031027 | #001029 | 19.0 |
-| Bottom of the same gradient | #C99362 | #D39059 | 2.7 |
+| Colour | Where | Status |
+|---|---|---|
+| #800020 wine red | Brand board, "Red" style, logo, posts | Verified, primary |
+| #FFFFFF white | "White" style, posts | Verified |
+| #202020 near-black | Style named "Gray", post text | Verified |
+| #2A2A2A near-black | Brand board | Verified, conflicts with #202020 |
+| #ECECEC light grey | Brand board, labelled white | Verified, conflicts with the "White" style |
+| #F3F4EF warm off-white | Post backgrounds | Verified |
+| #590419, #4B0013 deep wine | Post and concept backgrounds | Verified |
+| #BA002F bright red | Website concept headline | Verified |
+| #0F1C24 dark blue-black | Post backgrounds | Verified, campaign use |
+| #800022, #4B0000 | Packaging | Verified, near-duplicates of the wine reds |
 
-- Wine red is the recurring brand colour, in at least four depths (Verified as observed; which one is primary is Unknown).
-- Navy and sand appear in single campaign or collection graphics (Inferred: accents, not core colours).
+Sale red, navy and sand were seen in screenshots only and are treated as campaign colours (Inferred).
 
 ### Typography
-- Wordmark: high-contrast display serif, capitals (Verified). Font name: Unknown.
-- Campaign headings, offers and collection labels: geometric grotesque capitals. Resembles Space Grotesk (Inferred by eye, needs confirmation).
-- "NIGHT" and "BLACK FLAME" labels: monospaced style. Resembles Space Mono (Inferred by eye, needs confirmation).
-- Handwritten, brush and script lettering appears in campaigns (Verified). Font or custom drawing: Unknown.
-- Cyrillic support of the brand fonts: Unknown. This is a risk for a Ukrainian interface.
+| Font | Used for | Cyrillic | Available to the Figma integration |
+|---|---|---|---|
+| FLOWRISE | Logo | Unknown | No |
+| Mangro | Brand board display, large wordmark | Unknown (only Latin shown) | No |
+| Helvetica, Helvetica Neue | Brand board text, tagline | Depends on the licensed version | No |
+| Space Grotesk | Website concept, navigation and headlines | No (Google Fonts metadata) | Yes |
+| Space Mono | Collection labels | No (Google Fonts metadata) | Yes |
+| Manrope | Packaging text | Yes | Yes |
+
+- Conflict: the brand board names Mangro and Helvetica, but the website concept uses Space Grotesk.
+- Proposed: Space Grotesk for Latin text with Manrope for Ukrainian text, or Manrope throughout. To be decided at the Foundations gate.
+
+### Website concept (S6)
+Two 1440 x 1024 frames, "Desktop - 1" and "Desktop - 2" (Verified as a concept; approval status Unknown):
+- Header 64 high, 64 side padding, white, thin bottom line. Logo on the left; "HOME", "OUR PRODUCTS" and favourites, account and basket icons on the right.
+- Navigation text 16, 24 gap, 10 padding, square corners. Icons 16 inside 24.
+- Hero on #4B0013 with a grainy, blurred #BA002F headline, and a white section with a large #202020 statement.
+- No mobile layout, buttons, forms, product cards or states are shown.
 
 ### Layout and imagery
 - Product card pattern: small wordmark on top, cut-out product in the centre, collection name below, plain background (Verified, S3, S4)
@@ -51,27 +69,26 @@ Screenshots were taken on a wide-gamut display, so sampled values were converted
 - Symbol: four-pointed star used as a separator in the profile (Verified in text; status as a brand asset Unknown)
 
 ### Not evidence of the brand
-The buttons, tabs, icons and navigation in the screenshots belong to Instagram. They must not be used as TSVIT interface patterns. No TSVIT interface has been observed.
+The buttons, tabs, icons and navigation in the Instagram screenshots belong to Instagram. They must not be used as TSVIT interface patterns.
 
 ## Design-system scope
-- Core / Extended / Advanced: Unknown (Proposed: Core)
-- Themes: Unknown. Both light and dark wine-red graphics exist, which does not prove a light and dark interface theme. Proposed: one light theme with wine-red sections.
+- Breadth: Core (approved)
+- Theme: one light theme with wine-red sections (approved). No dark theme.
 - Accessibility target: Proposed WCAG 2.2 AA
 
 ## Technology and delivery
-- Frontend stack: Unknown. The repository has no application code.
-- Figma destination: Unknown
-- Storybook hosting: Unknown
+- Figma destination: new file "TSVIT DESIGN SYSTEM" in the owner's Personal team (created, empty)
+- Frontend stack and Storybook hosting: Unknown, decided at the Storybook planning gate
 
 ## Risks
-1. All interface components would be Proposed, because no TSVIT interface exists in the evidence.
-2. Fonts are unidentified, and licences and Cyrillic coverage are unchecked.
-3. Exact brand colours need the original files.
-4. This repository is public. Source screenshots and photos of people are kept out of it.
+1. Beyond the header, icons and headline styles, every interface component will be Proposed.
+2. Space Grotesk and Space Mono have no Cyrillic, and Ukrainian is required.
+3. The logo is live text in FLOWRISE, which the integration does not have. An outlined vector copy is needed to place it exactly.
+4. This repository is public. Source screenshots, photos of people and file links are kept out of it.
 
 ## Proposed research plan (after Gate 1)
-1. Read any existing brand or Figma files supplied by the owner and take exact colours and fonts from them.
-2. Review the remaining posts for repeated layouts and lettering.
+1. Resolve the colour and font conflicts above with the owner.
+2. Review the remaining pages of the brand file (goods, packaging, posts, stories, certificates) for repeated layouts.
 3. Assess component categories against the chosen platform and list omissions.
 4. Present the findings for Gate 2 before any Foundations work.
 

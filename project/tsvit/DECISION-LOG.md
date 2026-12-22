@@ -3,3 +3,7 @@
 | ID | Decision | Status (Verified/Inferred/Proposed/Unknown/Approved) | Rationale/evidence | Owner | Date | Affected assets |
 |---|---|---|---|---|---|---|
 | D1 | Base the design system on the TSVIT Instagram account | Approved | Owner request | Khris | 2026-12-22 | Whole project |
+| D2 | Online shop, mobile web first and then desktop | Approved | Owner answer | Khris | 2026-12-22 | Platform scope |
+| D3 | New Figma file "TSVIT DESIGN SYSTEM" in the Personal team | Approved | Owner answer | Khris | 2026-12-22 | Figma |
+| D4 | Ukrainian and English | Approved | Owner answer | Khris | 2026-12-22 | Typography, content |
+| D5 | Core breadth, one light theme with wine-red sections | Approved | Owner answer | Khris | 2026-12-22 | Whole system |
