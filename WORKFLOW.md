@@ -61,13 +61,13 @@ Do not start detailed design-system construction until approved.
 - Component relevance assessment and initial omissions report.
 
 ### Gate 2 — Research approval
-Present the evidence, gaps, inferred patterns, proposed interpretations, and component categories likely to be relevant. Obtain approval before defining Foundations.
+Present the evidence, gaps, inferred patterns, proposed interpretations, component categories likely to be relevant, and a one-page outline of the planned token and text style structure. Obtain approval before defining Foundations.
 
 ## Phase 3 — Foundations and token architecture
 
 ### Actions
 - Define the token naming convention and three-layer architecture.
-- Create palette ramps only where useful and evidence-supported; label generated steps.
+- Create full palette ramps and status colours per `foundations-completeness.md`; label generated steps.
 - Define semantic roles and theme mapping.
 - Define typography, spacing, sizing, grids, breakpoints, radii, borders, elevation, motion, and other relevant foundations.
 - Define DTCG-compatible canonical token representation.
@@ -80,10 +80,11 @@ Present the evidence, gaps, inferred patterns, proposed interpretations, and com
 - Canonical token JSON.
 - Export mapping and code syntax.
 - Foundations page.
-- Token QA report.
+- Token index (every semantic token with its reference and value).
+- Token QA and coverage report.
 
 ### Gate 3 — Foundations approval
-Show token naming, examples, theme behavior, scales, code syntax, and known inferred/proposed values. Do not build component families until approved.
+Show token naming, examples, theme behavior, scales, code syntax, known inferred/proposed values and the coverage report. Do not request approval while a required item is missing without a recorded reason. Do not build component families until approved.
 
 ## Phase 4 — Component design in Figma
 

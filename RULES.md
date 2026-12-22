@@ -44,8 +44,13 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 29. Use DTCG-compatible JSON as canonical exchange format unless an exception is approved.
 30. Generate only technology exports relevant to the approved project.
 31. Do not create a second theme unless it is evidenced or explicitly approved.
-32. Do not claim a complete 0–900 scale is brand-authentic if some steps were algorithmically derived. Mark derived steps Proposed and obtain approval.
-33. Typography naming such as H1–H6 and B1–B6 is a suggested taxonomy, not permission to invent unsupported font choices or scale values.
+32. Always build complete colour scales. Do not claim a scale is brand-authentic if some steps were derived. Mark derived steps Proposed and obtain approval at the Foundations gate.
+33. Build the full text system (Display, H1–H6, B1–B6, Label, Link, each with all weights). This is not permission to invent font choices; unevidenced sizes are Proposed.
+
+### Completeness
+- Follow `skills/figma-design-system/references/foundations-completeness.md`. A missing item needs a recorded reason and the owner's agreement.
+- Status colours (success, warning, error, information) and all interaction states are required. Creating them as Proposed values does not violate rule 8.
+- Rule 21 limits decorative variants. It never justifies leaving out states, scales or text styles.
 
 ## E. Figma construction
 

@@ -34,6 +34,10 @@ Examples:
 
 Use lowercase dot-separated or slash-separated paths consistently. Pick one convention for the project and document it. Names must communicate role, not appearance alone. Avoid names such as `blue-button` for semantic tokens.
 
+## Project convention
+
+Use the naming grammar and file split in `foundations-completeness.md` unless the owner supplies their own.
+
 ## DTCG source
 
 Use the current DTCG-compatible token object structure supported by the selected tooling. A simple illustrative example:

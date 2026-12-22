@@ -50,7 +50,8 @@ Ask for supported viewport ranges or device targets if known. If not known, prop
 ### 2.4 Design-system questions
 
 Ask for:
-- Desired breadth: Core, Extended, Advanced.
+- Desired breadth: Core, Extended, Advanced (this limits components, not Foundations).
+- A reference for the expected text styles, token naming and file structure (screenshot or file).
 - Existing design-system maturity and any existing libraries.
 - Brand constraints and non-negotiable visual elements.
 - Light/Dark theme expectations.
@@ -151,7 +152,7 @@ Include:
 - Links to component documentation and relevant component sets.
 - Explanation of what the system is based on: source observations, official guidelines, owner decisions, and approved proposals.
 
-Do not force a 0–900 palette if the evidence or product needs do not support it. If using the requested scale, document generated/interpolated steps as Proposed unless directly evidenced. Never imply that a sampled website color proves a complete palette.
+Foundations must be complete: build full colour scales, status colours, the full text system and every state, as defined in `skills/figma-design-system/references/foundations-completeness.md`. Document generated or interpolated values as Proposed unless directly evidenced. Never imply that a sampled website color proves a complete palette.
 
 ### 4.3 Components
 

@@ -27,7 +27,7 @@ Create the approved product design system directly in Figma using the available 
 - Ask approval before destructive edits or changes to existing shared libraries.
 
 ### 2. Foundations
-Build only approved foundations:
+Read `references/foundations-completeness.md` first and build everything it lists:
 - Color primitives and semantic mappings.
 - Typography styles.
 - Spacing, sizing, grid, breakpoints, radii, borders, elevation, motion, and other relevant foundations.
@@ -35,7 +35,7 @@ Build only approved foundations:
 - Token descriptions and source references.
 - Links/indexes to component families.
 
-Use Primitives → Semantic → Components. Do not use component-specific tokens before the semantic layer is approved. Use 0–900 color ramps only where justified; distinguish sampled values from proposed interpolations. Typography labels such as H1–H6 and B1–B6 are naming conventions, not a license to invent unsupported typefaces or values.
+Use Primitives → Semantic → Components. Do not use component-specific tokens before the semantic layer is approved. Build full color ramps; distinguish sampled values from proposed interpolations. Typography labels such as H1–H6 and B1–B6 are naming conventions, not a license to invent unsupported typefaces or values.
 
 ### 3. Component architecture
 For every approved category:
