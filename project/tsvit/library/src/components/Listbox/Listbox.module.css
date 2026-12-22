@@ -1,0 +1,127 @@
+.panel {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: var(--tsvit-border-width-line-default) solid var(--tsvit-panel-border);
+  border-radius: var(--tsvit-radius-overlay-default);
+  background: var(--tsvit-panel-bg);
+  box-shadow: none;
+}
+.list {
+  overflow-y: auto;
+}
+.list:empty {
+  display: none;
+}
+.message,
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--tsvit-field-inner-gap);
+  margin: 0;
+  padding: var(--tsvit-space-component-xl);
+  color: var(--tsvit-color-text-content-secondary);
+}
+.empty {
+  background: var(--tsvit-panel-bg);
+  border: var(--tsvit-border-width-line-default) solid var(--tsvit-panel-border);
+}
+.message svg {
+  width: var(--tsvit-size-icon-lg);
+  height: var(--tsvit-size-icon-lg);
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--tsvit-field-inner-gap);
+  cursor: pointer;
+}
+.text {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.option svg {
+  flex: none;
+  width: var(--tsvit-size-icon-md);
+  height: var(--tsvit-size-icon-md);
+}
+.check {
+  display: inline-flex;
+  width: var(--tsvit-size-icon-sm);
+  height: var(--tsvit-size-icon-sm);
+  border: var(--tsvit-border-width-line-default) solid;
+}
+.option .check svg {
+  width: 100%;
+  height: 100%;
+}
+.option.small {
+  min-height: var(--tsvit-field-size-small-height);
+  padding-inline: var(--tsvit-field-size-small-padding-inline);
+}
+.list.small {
+  max-height: calc(var(--tsvit-field-size-small-height) * 7);
+}
+.option.medium {
+  min-height: var(--tsvit-field-size-medium-height);
+  padding-inline: var(--tsvit-field-size-medium-padding-inline);
+}
+.list.medium {
+  max-height: calc(var(--tsvit-field-size-medium-height) * 7);
+}
+.option.large {
+  min-height: var(--tsvit-field-size-large-height);
+  padding-inline: var(--tsvit-field-size-large-padding-inline);
+}
+.list.large {
+  max-height: calc(var(--tsvit-field-size-large-height) * 7);
+}
+.option.light {
+  background: var(--tsvit-option-bg-default);
+  color: var(--tsvit-option-text-default);
+}
+.option.light:hover,
+.option.light[data-active] {
+  background: var(--tsvit-option-bg-hover);
+  color: var(--tsvit-option-text-hover);
+}
+.option.light:active {
+  background: var(--tsvit-option-bg-pressed);
+}
+.option.light[aria-selected='true']:not(.multiple) {
+  background: var(--tsvit-option-bg-selected);
+  color: var(--tsvit-option-text-selected);
+}
+.option.light[aria-disabled='true'] {
+  background: var(--tsvit-option-bg-default);
+  color: var(--tsvit-option-text-disabled);
+  cursor: not-allowed;
+}
+.option.wine {
+  background: transparent;
+  color: var(--tsvit-option-on-wine-text-default);
+}
+.option.wine:hover,
+.option.wine[data-active] {
+  background: var(--tsvit-option-on-wine-bg-hover);
+  color: var(--tsvit-option-on-wine-text-hover);
+}
+.option.wine:active {
+  background: var(--tsvit-option-on-wine-bg-pressed);
+}
+.option.wine[aria-selected='true']:not(.multiple) {
+  background: var(--tsvit-option-on-wine-bg-selected);
+  color: var(--tsvit-option-on-wine-text-selected);
+}
+.option.wine[aria-disabled='true'] {
+  background: transparent;
+  color: var(--tsvit-option-on-wine-text-disabled);
+  cursor: not-allowed;
+}
+.option[data-active] {
+  outline: var(--tsvit-border-width-focus-ring) solid var(--tsvit-field-focus-ring);
+  outline-offset: calc(var(--tsvit-border-width-focus-offset) * -1);
+}

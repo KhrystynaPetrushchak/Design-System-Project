@@ -3,3 +3,11 @@
 *::after {
   box-sizing: border-box;
 }
+.tsvit-visually-hidden {
+  position: absolute;
+  width: var(--tsvit-border-width-1);
+  height: var(--tsvit-border-width-1);
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

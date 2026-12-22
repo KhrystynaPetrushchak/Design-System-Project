@@ -1,0 +1,47 @@
+# Real device and screen reader testing — TSVIT
+
+Status: **not run.** Everything below is untested. The checks are defined in `templates/DEVICE-TESTING.md` on `main`.
+
+## How to open the build
+On a computer on the same Wi-Fi as the phone, in `library/`:
+
+```bash
+npm install
+npm run storybook -- --host 0.0.0.0
+```
+
+On the phone open `http://<computer's local address>:6006`. This stays on your network and publishes nothing.
+
+Tester and date:
+
+## Checks
+1 touch, 2 layout in portrait and landscape, 3 zoom at 200%, 4 screen reader names, states and announcements,
+5 reading order, 6 keyboard on a computer, 7 Ukrainian and English.
+
+| Component | iPhone + VoiceOver | Android + TalkBack | Computer keyboard | Failed checks and notes |
+|---|---|---|---|---|
+| Button | | | | |
+| IconButton | | | | |
+| TextLink | | | | |
+| TextField | | | | |
+| PasswordField | | | | |
+| NumberField | | | | |
+| SearchField and SearchResults | | | | |
+| Dropdown | | | | |
+| Combobox | | | | |
+| DropdownList | | | | |
+| DatePicker and Calendar | | | | |
+| Checkbox | | | | |
+| Radio | | | | |
+| Switch | | | | |
+| SegmentedControl | | | | |
+| Slider | | | | |
+| SizeSelector | | | | |
+| QuantityStepper | | | | |
+| FileUpload and FileItem | | | | |
+
+## Look closely at
+- Calendar on a 360 wide screen: day cells are about 40px, under the 44px touch target.
+- Slider with two thumbs: dragging each one.
+- Dropdown and Combobox: whether VoiceOver and TalkBack follow the highlighted option.
+- DatePicker: focus moving into the calendar and back.

@@ -2,7 +2,7 @@
 
 React components and Storybook for the TSVIT Lingerie design system. Version 0.1.0, private.
 
-Status: batch 1 of 5 (tokens, icons, Button, IconButton, TextLink). Plan: `../STORYBOOK-PLAN.md`.
+Status: batches 1 and 2 of 5 (tokens, icons, actions, inputs). Plan: `../STORYBOOK-PLAN.md`.
 
 ## Run
 
@@ -49,10 +49,15 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Known limits
 
+- The Figma calendar is 370 wide and does not fit a 360 screen. In code the day cells shrink to about
+  40px there, under the 44px touch target. This needs a design decision.
+- Real phone and screen reader tests have not been run; see `../DEVICE-TESTING.md`.
+- Sizes of the inputs were measured against Figma. Colours and type use the same tokens but were not
+  measured state by state.
 - Not tested on real devices or with screen readers. Automated checks are not a conformance claim.
 - Screenshot comparison with Figma was done by eye, not pixel by pixel.
 - Hover and pressed styles have no static stories.
 
 ## Changelog
 
-- 0.1.0: tokens, icons, Button, IconButton, TextLink.
+- 0.1.0: tokens, icons, Button, IconButton, TextLink, and the inputs.
