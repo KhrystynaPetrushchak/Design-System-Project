@@ -19,3 +19,5 @@
 | D15 | Actions components approved after the owner's own edits to the section; its overview is the model for every category | Approved | Owner message | Khris | 2026-12-22 | Component sections |
 | D16 | Inputs components approved | Approved | Owner decision card | Khris | 2026-12-22 | Inputs section |
 | D17 | Navigation components approved | Approved | Owner decision card | Khris | 2026-12-22 | Navigation section |
+| D18 | Product and content components approved | Approved | Owner decision card | Khris | 2026-12-22 | Product and content section |
+| D19 | Long category sections split into small sections on the same page | Approved | Owner message and decision card | Khris | 2026-12-22 | Components page |

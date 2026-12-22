@@ -5,6 +5,7 @@ Figma: "TSVIT DESIGN SYSTEM", page Components. Tokens: `tokens/components.tokens
 ## Layout standard (from Khris's example, 2026-12-22)
 - Components page: one Figma section per category (Actions, Inputs, ...). Each component sits in its category, for example dropdowns under Inputs.
 - A category section holds an overview frame (header, "All ... components" table: type, description, options and states), then one "<Name> — Spec" frame per component, stacked.
+- A large category is split into small sections named "<Category> · <Group>", each with its own overview, placed in one row per category (owner request, 2026-12-22).
 - A spec frame: doc header (breadcrumb, title, description, chips) over a grid. Columns: Light and Wine backgrounds, each Medium, Small, Large. Rows: state, then style or type. Below: property combinations for every style and size on both backgrounds.
 
 ## Category 1: Actions (approved 2026-12-22)
@@ -100,7 +101,7 @@ Destination names and footer links are Proposed. The no returns notice comes fro
 
 Icon and border contrast and keyboard behaviour are not tested yet.
 
-## Category 4: Product and content (waiting for approval)
+## Category 4: Product and content (approved 2026-12-22)
 
 11 spec sheets and 260 variants.
 
@@ -125,3 +126,20 @@ Space Grotesk has no hryvnia sign, so prices are written with UAH.
 | Unlinked colours or unstyled text in the section | None |
 | Text contrast, 338 enabled text layers | All 4.5:1 or higher |
 | Component tokens in Figma compared with JSON | Identical (414 tokens) |
+
+## Category 5: Feedback and overlays (waiting for approval)
+
+7 spec sheets and 110 variants: Basket drawer, Dialog (size guide, confirm), Bag item, Notice, Empty state, Popover, Tooltip.
+
+Messages and wording are proposals. Size table values wait for the owner's size chart.
+
+### For implementation
+- Dialog and drawer trap focus, close on Escape and return focus to the trigger.
+- Notices are announced to screen readers. Tooltips also open on keyboard focus.
+
+### Checks run
+| Check | Result |
+|---|---|
+| Unlinked colours or unstyled text | None |
+| Text contrast, 284 enabled text layers | All 4.5:1 or higher |
+| Component tokens in Figma compared with JSON | Identical (444 tokens) |
