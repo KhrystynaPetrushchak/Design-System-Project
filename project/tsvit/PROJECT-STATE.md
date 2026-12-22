@@ -31,7 +31,7 @@ See `DISCOVERY.md`, `RESEARCH.md`, `FOUNDATIONS.md`, `SOURCE-REGISTER.md`, `DECI
 |---|---|---|---|---|
 | Discovery | Approved | Khris | 2026-12-22 | Decision card |
 | Research | Approved | Khris | 2026-12-22 | Decision card |
-| Foundations | Pending | | | Submitted 2026-12-22 |
+| Foundations | Pending | | | v0.1 returned with changes; v0.2 submitted 2026-12-22 |
 | Component categories | Pending | | | |
 | Final Figma | Pending | | | |
 | Storybook plan | Pending | | | |

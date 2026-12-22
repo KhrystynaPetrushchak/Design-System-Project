@@ -1,0 +1,1061 @@
+{
+  "$description": "Tier 2. Text metrics per level. $value is the mobile mode.",
+  "type": {
+    "display-large": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.40}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-large-size",
+            "modes": {
+              "mobile": "{font.size.40}",
+              "desktop": "{font.size.64}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.46}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-large-line-height",
+            "modes": {
+              "mobile": "{font.line-height.46}",
+              "desktop": "{font.line-height.72}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.3}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-large-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.3}",
+              "desktop": "{font.letter-spacing.5}"
+            }
+          }
+        }
+      }
+    },
+    "display-medium": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.36}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-medium-size",
+            "modes": {
+              "mobile": "{font.size.36}",
+              "desktop": "{font.size.52}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.42}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-medium-line-height",
+            "modes": {
+              "mobile": "{font.line-height.42}",
+              "desktop": "{font.line-height.58}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.3}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-medium-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.3}",
+              "desktop": "{font.letter-spacing.4}"
+            }
+          }
+        }
+      }
+    },
+    "display-small": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.32}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-small-size",
+            "modes": {
+              "mobile": "{font.size.32}",
+              "desktop": "{font.size.44}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.38}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-small-line-height",
+            "modes": {
+              "mobile": "{font.line-height.38}",
+              "desktop": "{font.line-height.50}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.3}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-display-small-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.3}",
+              "desktop": "{font.letter-spacing.4}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h1": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.30}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h1-size",
+            "modes": {
+              "mobile": "{font.size.30}",
+              "desktop": "{font.size.40}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.36}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h1-line-height",
+            "modes": {
+              "mobile": "{font.line-height.36}",
+              "desktop": "{font.line-height.46}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.2}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h1-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.2}",
+              "desktop": "{font.letter-spacing.3}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h2": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.26}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h2-size",
+            "modes": {
+              "mobile": "{font.size.26}",
+              "desktop": "{font.size.32}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.32}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h2-line-height",
+            "modes": {
+              "mobile": "{font.line-height.32}",
+              "desktop": "{font.line-height.38}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.2}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h2-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.2}",
+              "desktop": "{font.letter-spacing.3}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h3": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.22}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h3-size",
+            "modes": {
+              "mobile": "{font.size.22}",
+              "desktop": "{font.size.28}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.28}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h3-line-height",
+            "modes": {
+              "mobile": "{font.line-height.28}",
+              "desktop": "{font.line-height.34}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.2}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h3-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.2}",
+              "desktop": "{font.letter-spacing.2}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h4": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.20}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h4-size",
+            "modes": {
+              "mobile": "{font.size.20}",
+              "desktop": "{font.size.24}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.26}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h4-line-height",
+            "modes": {
+              "mobile": "{font.line-height.26}",
+              "desktop": "{font.line-height.30}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.2}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h4-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.2}",
+              "desktop": "{font.letter-spacing.2}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h5": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h5-size",
+            "modes": {
+              "mobile": "{font.size.18}",
+              "desktop": "{font.size.20}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h5-line-height",
+            "modes": {
+              "mobile": "{font.line-height.24}",
+              "desktop": "{font.line-height.26}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.1}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h5-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.1}",
+              "desktop": "{font.letter-spacing.2}"
+            }
+          }
+        }
+      }
+    },
+    "heading-h6": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h6-size",
+            "modes": {
+              "mobile": "{font.size.16}",
+              "desktop": "{font.size.18}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.22}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h6-line-height",
+            "modes": {
+              "mobile": "{font.line-height.22}",
+              "desktop": "{font.line-height.24}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.1}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-heading-h6-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.1}",
+              "desktop": "{font.letter-spacing.1}"
+            }
+          }
+        }
+      }
+    },
+    "body-b1": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b1-size",
+            "modes": {
+              "mobile": "{font.size.18}",
+              "desktop": "{font.size.18}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.28}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b1-line-height",
+            "modes": {
+              "mobile": "{font.line-height.28}",
+              "desktop": "{font.line-height.28}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b1-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "body-b2": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b2-size",
+            "modes": {
+              "mobile": "{font.size.16}",
+              "desktop": "{font.size.16}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b2-line-height",
+            "modes": {
+              "mobile": "{font.line-height.24}",
+              "desktop": "{font.line-height.24}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b2-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "body-b3": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b3-size",
+            "modes": {
+              "mobile": "{font.size.14}",
+              "desktop": "{font.size.14}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b3-line-height",
+            "modes": {
+              "mobile": "{font.line-height.20}",
+              "desktop": "{font.line-height.20}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b3-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "body-b4": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.13}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b4-size",
+            "modes": {
+              "mobile": "{font.size.13}",
+              "desktop": "{font.size.13}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b4-line-height",
+            "modes": {
+              "mobile": "{font.line-height.18}",
+              "desktop": "{font.line-height.18}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b4-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "body-b5": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b5-size",
+            "modes": {
+              "mobile": "{font.size.12}",
+              "desktop": "{font.size.12}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b5-line-height",
+            "modes": {
+              "mobile": "{font.line-height.16}",
+              "desktop": "{font.line-height.16}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b5-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "body-b6": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.10}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b6-size",
+            "modes": {
+              "mobile": "{font.size.10}",
+              "desktop": "{font.size.10}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.14}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b6-line-height",
+            "modes": {
+              "mobile": "{font.line-height.14}",
+              "desktop": "{font.line-height.14}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-body-b6-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "label-large": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-large-size",
+            "modes": {
+              "mobile": "{font.size.16}",
+              "desktop": "{font.size.16}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-large-line-height",
+            "modes": {
+              "mobile": "{font.line-height.20}",
+              "desktop": "{font.line-height.20}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.2}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-large-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.2}",
+              "desktop": "{font.letter-spacing.2}"
+            }
+          }
+        }
+      }
+    },
+    "label-medium": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-medium-size",
+            "modes": {
+              "mobile": "{font.size.14}",
+              "desktop": "{font.size.14}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-medium-line-height",
+            "modes": {
+              "mobile": "{font.line-height.18}",
+              "desktop": "{font.line-height.18}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.1}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-medium-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.1}",
+              "desktop": "{font.letter-spacing.1}"
+            }
+          }
+        }
+      }
+    },
+    "label-small": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-small-size",
+            "modes": {
+              "mobile": "{font.size.12}",
+              "desktop": "{font.size.12}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-small-line-height",
+            "modes": {
+              "mobile": "{font.line-height.16}",
+              "desktop": "{font.line-height.16}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.1}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-label-small-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.1}",
+              "desktop": "{font.letter-spacing.1}"
+            }
+          }
+        }
+      }
+    },
+    "link-large": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-large-size",
+            "modes": {
+              "mobile": "{font.size.18}",
+              "desktop": "{font.size.18}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.28}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-large-line-height",
+            "modes": {
+              "mobile": "{font.line-height.28}",
+              "desktop": "{font.line-height.28}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-large-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "link-medium": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-medium-size",
+            "modes": {
+              "mobile": "{font.size.16}",
+              "desktop": "{font.size.16}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-medium-line-height",
+            "modes": {
+              "mobile": "{font.line-height.24}",
+              "desktop": "{font.line-height.24}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-medium-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "link-small": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-small-size",
+            "modes": {
+              "mobile": "{font.size.14}",
+              "desktop": "{font.size.14}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-small-line-height",
+            "modes": {
+              "mobile": "{font.line-height.20}",
+              "desktop": "{font.line-height.20}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-link-small-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "collection-large": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-large-size",
+            "modes": {
+              "mobile": "{font.size.18}",
+              "desktop": "{font.size.20}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-large-line-height",
+            "modes": {
+              "mobile": "{font.line-height.24}",
+              "desktop": "{font.line-height.26}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-large-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "collection-medium": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-medium-size",
+            "modes": {
+              "mobile": "{font.size.14}",
+              "desktop": "{font.size.16}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.18}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-medium-line-height",
+            "modes": {
+              "mobile": "{font.line-height.18}",
+              "desktop": "{font.line-height.22}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-medium-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    },
+    "collection-small": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-small-size",
+            "modes": {
+              "mobile": "{font.size.12}",
+              "desktop": "{font.size.12}"
+            }
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-small-line-height",
+            "modes": {
+              "mobile": "{font.line-height.16}",
+              "desktop": "{font.line-height.16}"
+            }
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.0}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-type-collection-small-letter-spacing",
+            "modes": {
+              "mobile": "{font.letter-spacing.0}",
+              "desktop": "{font.letter-spacing.0}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

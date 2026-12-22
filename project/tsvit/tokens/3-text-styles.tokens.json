@@ -1,0 +1,1950 @@
+{
+  "$description": "Composite text styles. Name: Group/Level/Weight.",
+  "Display": {
+    "Large": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-large.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.display-large.letter-spacing}",
+          "lineHeight": 1.125
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-large.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-large.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.display-large.letter-spacing}",
+          "lineHeight": 1.125
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-large.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-large.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.display-large.letter-spacing}",
+          "lineHeight": 1.125
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-large.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-large.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.display-large.letter-spacing}",
+          "lineHeight": 1.125
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-large.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-large.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.display-large.letter-spacing}",
+          "lineHeight": 1.125
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-large.line-height}"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-medium.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.display-medium.letter-spacing}",
+          "lineHeight": 1.115
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-medium.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-medium.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.display-medium.letter-spacing}",
+          "lineHeight": 1.115
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-medium.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-medium.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.display-medium.letter-spacing}",
+          "lineHeight": 1.115
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-medium.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-medium.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.display-medium.letter-spacing}",
+          "lineHeight": 1.115
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-medium.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-medium.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.display-medium.letter-spacing}",
+          "lineHeight": 1.115
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-medium.line-height}"
+          }
+        }
+      }
+    },
+    "Small": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-small.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.display-small.letter-spacing}",
+          "lineHeight": 1.136
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-small.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-small.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.display-small.letter-spacing}",
+          "lineHeight": 1.136
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-small.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-small.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.display-small.letter-spacing}",
+          "lineHeight": 1.136
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-small.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-small.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.display-small.letter-spacing}",
+          "lineHeight": 1.136
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-small.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.display-small.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.display-small.letter-spacing}",
+          "lineHeight": 1.136
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.display-small.line-height}"
+          }
+        }
+      }
+    }
+  },
+  "Heading": {
+    "H1": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h1.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h1.letter-spacing}",
+          "lineHeight": 1.15
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h1.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h1.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h1.letter-spacing}",
+          "lineHeight": 1.15
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h1.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h1.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h1.letter-spacing}",
+          "lineHeight": 1.15
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h1.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h1.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h1.letter-spacing}",
+          "lineHeight": 1.15
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h1.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h1.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h1.letter-spacing}",
+          "lineHeight": 1.15
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h1.line-height}"
+          }
+        }
+      }
+    },
+    "H2": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h2.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h2.letter-spacing}",
+          "lineHeight": 1.188
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h2.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h2.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h2.letter-spacing}",
+          "lineHeight": 1.188
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h2.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h2.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h2.letter-spacing}",
+          "lineHeight": 1.188
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h2.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h2.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h2.letter-spacing}",
+          "lineHeight": 1.188
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h2.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h2.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h2.letter-spacing}",
+          "lineHeight": 1.188
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h2.line-height}"
+          }
+        }
+      }
+    },
+    "H3": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h3.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h3.letter-spacing}",
+          "lineHeight": 1.214
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h3.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h3.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h3.letter-spacing}",
+          "lineHeight": 1.214
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h3.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h3.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h3.letter-spacing}",
+          "lineHeight": 1.214
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h3.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h3.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h3.letter-spacing}",
+          "lineHeight": 1.214
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h3.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h3.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h3.letter-spacing}",
+          "lineHeight": 1.214
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h3.line-height}"
+          }
+        }
+      }
+    },
+    "H4": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h4.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h4.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h4.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h4.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h4.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h4.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h4.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h4.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h4.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h4.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h4.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h4.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h4.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h4.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h4.line-height}"
+          }
+        }
+      }
+    },
+    "H5": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h5.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h5.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h5.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h5.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h5.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h5.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h5.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h5.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h5.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h5.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h5.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h5.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h5.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h5.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h5.line-height}"
+          }
+        }
+      }
+    },
+    "H6": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h6.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.heading-h6.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h6.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h6.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.heading-h6.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h6.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h6.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.heading-h6.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h6.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h6.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.heading-h6.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h6.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontSize": "{type.heading-h6.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.heading-h6.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.heading-h6.line-height}"
+          }
+        }
+      }
+    }
+  },
+  "Body": {
+    "B1": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b1.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b1.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b1.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b1.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b1.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b1.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b1.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b1.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b1.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b1.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b1.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b1.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b1.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b1.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b1.line-height}"
+          }
+        }
+      }
+    },
+    "B2": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b2.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b2.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b2.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b2.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b2.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b2.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b2.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b2.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b2.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b2.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b2.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b2.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b2.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b2.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b2.line-height}"
+          }
+        }
+      }
+    },
+    "B3": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b3.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b3.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b3.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b3.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b3.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b3.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b3.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b3.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b3.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b3.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b3.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b3.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b3.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b3.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b3.line-height}"
+          }
+        }
+      }
+    },
+    "B4": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b4.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b4.letter-spacing}",
+          "lineHeight": 1.385
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b4.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b4.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b4.letter-spacing}",
+          "lineHeight": 1.385
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b4.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b4.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b4.letter-spacing}",
+          "lineHeight": 1.385
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b4.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b4.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b4.letter-spacing}",
+          "lineHeight": 1.385
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b4.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b4.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b4.letter-spacing}",
+          "lineHeight": 1.385
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b4.line-height}"
+          }
+        }
+      }
+    },
+    "B5": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b5.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b5.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b5.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b5.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b5.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b5.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b5.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b5.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b5.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b5.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b5.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b5.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b5.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b5.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b5.line-height}"
+          }
+        }
+      }
+    },
+    "B6": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b6.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.body-b6.letter-spacing}",
+          "lineHeight": 1.4
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b6.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b6.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.body-b6.letter-spacing}",
+          "lineHeight": 1.4
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b6.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b6.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.body-b6.letter-spacing}",
+          "lineHeight": 1.4
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b6.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b6.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.body-b6.letter-spacing}",
+          "lineHeight": 1.4
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b6.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.body-b6.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.body-b6.letter-spacing}",
+          "lineHeight": 1.4
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "none",
+            "lineHeight": "{type.body-b6.line-height}"
+          }
+        }
+      }
+    }
+  },
+  "Label": {
+    "Large": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-large.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.label-large.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-large.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-large.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.label-large.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-large.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-large.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.label-large.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-large.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-large.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.label-large.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-large.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-large.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.label-large.letter-spacing}",
+          "lineHeight": 1.25
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-large.line-height}"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-medium.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.label-medium.letter-spacing}",
+          "lineHeight": 1.286
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-medium.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-medium.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.label-medium.letter-spacing}",
+          "lineHeight": 1.286
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-medium.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-medium.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.label-medium.letter-spacing}",
+          "lineHeight": 1.286
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-medium.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-medium.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.label-medium.letter-spacing}",
+          "lineHeight": 1.286
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-medium.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-medium.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.label-medium.letter-spacing}",
+          "lineHeight": 1.286
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-medium.line-height}"
+          }
+        }
+      }
+    },
+    "Small": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-small.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.label-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-small.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-small.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.label-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-small.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-small.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.label-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-small.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-small.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.label-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-small.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.label-small.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.label-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.label-small.line-height}"
+          }
+        }
+      }
+    }
+  },
+  "Link": {
+    "Large": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-large.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.link-large.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-large.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-large.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.link-large.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-large.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-large.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.link-large.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-large.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-large.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.link-large.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-large.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-large.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.link-large.letter-spacing}",
+          "lineHeight": 1.556
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-large.line-height}"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-medium.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.link-medium.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-medium.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-medium.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.link-medium.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-medium.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-medium.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.link-medium.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-medium.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-medium.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.link-medium.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-medium.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-medium.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.link-medium.letter-spacing}",
+          "lineHeight": 1.5
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-medium.line-height}"
+          }
+        }
+      }
+    },
+    "Small": {
+      "Light": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-small.size}",
+          "fontWeight": "{font.weight.light}",
+          "letterSpacing": "{type.link-small.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-small.line-height}"
+          }
+        }
+      },
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-small.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.link-small.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-small.line-height}"
+          }
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-small.size}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{type.link-small.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-small.line-height}"
+          }
+        }
+      },
+      "SemiBold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-small.size}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{type.link-small.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-small.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.text}",
+          "fontSize": "{type.link-small.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.link-small.letter-spacing}",
+          "lineHeight": 1.429
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "none",
+            "textDecoration": "underline",
+            "lineHeight": "{type.link-small.line-height}"
+          }
+        }
+      }
+    }
+  },
+  "Collection": {
+    "Large": {
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-large.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.collection-large.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-large.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-large.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.collection-large.letter-spacing}",
+          "lineHeight": 1.3
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-large.line-height}"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-medium.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.collection-medium.letter-spacing}",
+          "lineHeight": 1.375
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-medium.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-medium.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.collection-medium.letter-spacing}",
+          "lineHeight": 1.375
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-medium.line-height}"
+          }
+        }
+      }
+    },
+    "Small": {
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-small.size}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{type.collection-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-small.line-height}"
+          }
+        }
+      },
+      "Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.collection}",
+          "fontSize": "{type.collection-small.size}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{type.collection-small.letter-spacing}",
+          "lineHeight": 1.333
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "textCase": "uppercase",
+            "textDecoration": "none",
+            "lineHeight": "{type.collection-small.line-height}"
+          }
+        }
+      }
+    }
+  }
+}
