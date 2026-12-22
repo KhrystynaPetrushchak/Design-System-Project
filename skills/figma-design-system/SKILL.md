@@ -126,3 +126,7 @@ Stop and request owner input if:
 - A proposed design change materially affects approved branding.
 - An approved component/token must be changed.
 - A required platform behavior cannot be inferred safely.
+
+## Verification
+
+Before any component or final approval, follow `references/verification.md` in full.

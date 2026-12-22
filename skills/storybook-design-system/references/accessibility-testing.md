@@ -23,3 +23,7 @@ Use available project-approved tooling. Potential test types:
 - Responsive viewport checks.
 
 Automated tools do not replace manual review. Report tool versions, commands, results, and limitations. Do not state WCAG conformance based only on an automated scan.
+
+## Real devices and screen readers
+
+Required before the final Storybook approval (RULES.md rules 73 to 76). Use `templates/DEVICE-TESTING.md`. A cloud session has no physical phone or screen reader: prepare the checklist and a build the tester can open, ask the owner to run it, and record the results. Making that build reachable from a phone is a deployment and needs approval; running Storybook on the tester's computer and opening it over the local network does not publish anything.

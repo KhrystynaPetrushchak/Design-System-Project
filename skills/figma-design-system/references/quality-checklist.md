@@ -51,6 +51,7 @@
 - [ ] Limitations and untested criteria disclosed.
 
 ## Verification
+- [ ] Detailed check in `verification.md` completed for every component, with counts and gaps reported.
 - [ ] Actual Figma output inspected.
 - [ ] Links and references work where verifiable.
 - [ ] No unsupported operation claimed as complete.

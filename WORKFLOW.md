@@ -171,6 +171,8 @@ Obtain explicit approval for framework, language, package manager, architecture,
 - Report skipped tests and why.
 
 ### Gate 6 — Storybook final approval
+Real phone and screen reader results (`templates/DEVICE-TESTING.md`) are part of this package; unrun items are listed as untested.
+
 Present implementation summary, Storybook access/run instructions, QA results, deviations, known limitations, and release readiness. Obtain explicit approval.
 
 ## Phase 9 — Handoff

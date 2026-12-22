@@ -35,7 +35,8 @@
 - [ ] Storybook build run.
 - [ ] Accessibility checks performed and limitations recorded.
 - [ ] Responsive checks performed.
-- [ ] Visual comparison against Figma performed.
+- [ ] Code compared with Figma by measured values.
+- [ ] Real phone and screen reader tests run from `templates/DEVICE-TESTING.md`, or each unrun item reported as untested.
 
 ## Delivery
 - [ ] Local run/install instructions.
