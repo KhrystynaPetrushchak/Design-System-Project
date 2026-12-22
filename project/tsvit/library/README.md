@@ -2,7 +2,7 @@
 
 React components and Storybook for the TSVIT Lingerie design system. Version 0.1.0, private.
 
-Status: batches 1 to 3 of 5 (tokens, icons, actions, inputs, navigation). Plan: `../STORYBOOK-PLAN.md`.
+Status: batches 1 to 4 of 5 (tokens, icons, actions, inputs, navigation, product and content). Plan: `../STORYBOOK-PLAN.md`.
 
 ## Run
 
@@ -49,6 +49,8 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Known limits
 
+- `OrderSteps` is 164 tall at 1280, Figma draws 156: the code uses the larger desktop heading sizes.
+- `ImageGallery` has no zoom. Product photos are not in the repository, so stories show placeholders.
 - Pagination with many pages wraps to a second line on a 360 screen (Figma draws it 364 wide). The
   48px targets are kept.
 - The logo file is not in this public repository. Pass it to `Logo`, `Header` and `Footer`; without it
@@ -64,5 +66,6 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Changelog
 
+- 0.3.0: product and content.
 - 0.2.0: navigation.
 - 0.1.0: tokens, icons, Button, IconButton, TextLink, and the inputs.

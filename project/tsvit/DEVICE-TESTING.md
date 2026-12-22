@@ -48,10 +48,21 @@ Tester and date:
 | Tabs | | | | |
 | Breadcrumbs | | | | |
 | Pagination | | | | |
+| Badge and Price | | | | |
+| ProductCard | | | | |
+| GiftCertificateCard | | | | |
+| ImageGallery | | | | |
+| Hero | | | | |
+| OrderSteps | | | | |
+| Accordion | | | | |
+| Avatar | | | | |
+| Skeleton | | | | |
 
 ## Look closely at
 - Calendar on a 360 wide screen: day cells are about 40px, under the 44px touch target (accepted by the owner).
 - MobileMenu: focus stays in the menu and returns to the menu button after closing.
+- ImageGallery: swiping the photo does not fight page scrolling; dots are small (24px targets).
+- Price on sale: both prices are read as "Price" and "Was".
 - LanguageSwitch: the Ukrainian and English names are read in the right language.
 - Slider with two thumbs: dragging each one.
 - Dropdown and Combobox: whether VoiceOver and TalkBack follow the highlighted option.
