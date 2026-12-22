@@ -39,7 +39,17 @@ Each level has Light, Regular, Medium, SemiBold and Bold. A weight the font does
 - Three tiers: primitive, semantic, component. Designs and components never use primitives directly.
 - One naming grammar, written on the Foundations page. Colour: `color/<element>/<role>/<variant-or-state>`. Other tokens: `<category>/<group>/<name>`.
 - Comparable roles have the same variants. A gap in the matrix needs a stated reason.
-- One collection and one JSON file per tier and concern, numbered so they sort in order.
+- Unless the owner's reference says otherwise, use these variable collections, with one JSON file for each that holds tokens:
+
+| Collection | Holds | Modes |
+|---|---|---|
+| 🎨 Color / Primitive | Raw colour scales | one |
+| 🎨 Color / Semantic | Colour roles | one per theme |
+| 📐 Spacing | Spacing, sizes, shape, grid, motion, layers | one per screen size |
+| 🔤 Typography | Font values and text metrics | screen size and language |
+| 🧩 Components | Component tokens, added with each component | one per theme |
+
+- Raw values inside Spacing and Typography sit in a `primitive/` group.
 - A generated token index lists every semantic token, its CSS name, the primitive it points to and its value.
 - Primitives are hidden from Figma pickers; every variable has a scope, description and code syntax.
 
