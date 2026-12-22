@@ -7,7 +7,7 @@
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: React 19, TypeScript 5.9, Vite 8, Storybook 11 (see `STORYBOOK-PLAN.md`)
 - Current gate: review of Storybook batch 5, then Gate 6 (final release)
-- Next permitted action: owner reviews batch 5, then runs `DEVICE-TESTING.md` before Gate 6. Real device tests (`DEVICE-TESTING.md`) not run.
+- Next permitted action: owner reviews batch 5, then Gate 6. Manual phone and screen reader testing was removed as a step by the owner (2026-12-22); it was not done.
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.
