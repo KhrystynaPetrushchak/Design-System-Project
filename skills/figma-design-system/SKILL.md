@@ -60,7 +60,7 @@ For every approved category:
 - Use token references instead of arbitrary local fills, strokes, text styles, radii, and spacing.
 - Organize components into clear sections and family groupings.
 - Use a documentation section for every component: description/rules first, visual matrix/specimens second.
-- Keep the approved page order: Cover, 🎨 Foundations, Components, Handoff & Documentation.
+- Keep the approved page order, with a `-` divider page between each pair: 🌸 Cover, 🎨 Foundations, 🧩 Components, 📘 Handoff & Documentation.
 
 ### 5. Component specimen matrix
 For each component, show relevant:

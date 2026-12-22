@@ -82,10 +82,13 @@ Ask for an explicit approval or requested changes. Silence, continued conversati
 
 The expected Figma file structure is:
 
-1. `Cover`
-2. `🎨 Foundations`
-3. `Components`
-4. `Handoff & Documentation`
+1. `🌸 Cover`
+2. `-` (divider page)
+3. `🎨 Foundations`
+4. `-` (divider page)
+5. `🧩 Components`
+6. `-` (divider page)
+7. `📘 Handoff & Documentation`
 
 The Storybook deliverable is both:
 - a working, reusable frontend component library suitable for integration, and

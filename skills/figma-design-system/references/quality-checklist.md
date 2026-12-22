@@ -1,7 +1,8 @@
 # Figma Quality Checklist
 
 ## Structure
-- [ ] Correct page order and names.
+- [ ] Correct page order, names, emoji and divider pages.
+- [ ] Cover page canvas colour matches the cover frame.
 - [ ] Cover includes project scope and source summary.
 - [ ] Foundations includes relevant styles, variables, and token documentation.
 - [ ] Components grouped and navigable.

@@ -2,10 +2,15 @@
 
 ## Page order
 
-1. `Cover`
-2. `🎨 Foundations`
-3. `Components`
-4. `Handoff & Documentation`
+1. `🌸 Cover`
+2. `-` (divider page)
+3. `🎨 Foundations`
+4. `-` (divider page)
+5. `🧩 Components`
+6. `-` (divider page)
+7. `📘 Handoff & Documentation`
+
+Keep these names, emoji and divider pages exactly. Set the canvas background of the Cover page to the same colour as the cover frame, so the cover reads as one surface.
 
 ## Foundations organization
 

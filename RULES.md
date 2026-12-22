@@ -61,7 +61,7 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 38. Create Component Sets for coherent variant families.
 39. Add meaningful descriptions to components and variables.
 40. Use consistent, human-readable names for pages, sections, layers, components, properties, and variables.
-41. Keep the approved page structure: Cover, 🎨 Foundations, Components, Handoff & Documentation.
+41. Keep the approved page structure, with a `-` divider page between each pair: 🌸 Cover, 🎨 Foundations, 🧩 Components, 📘 Handoff & Documentation.
 42. Verify object creation and relationships through the available Figma integration; do not infer success from a tool call request.
 43. If MCP cannot perform an operation, report it and request an approved workaround.
 44. Never overwrite or delete existing user assets without explicit authorization.
