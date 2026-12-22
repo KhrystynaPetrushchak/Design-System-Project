@@ -1,6 +1,6 @@
 # Discovery — TSVIT Lingerie
 
-Status: owner answers received 2026-12-22. Submitted for Gate 1 approval.
+Status: owner answers received 2026-12-22. Gate 1 approved by Khris, 2026-12-22. Later findings are in `RESEARCH.md`, which takes precedence.
 Labels follow `INSTRUCTIONS.md` 3.3: Verified, Inferred, Proposed, Unknown.
 
 ## Project overview
@@ -93,6 +93,6 @@ The buttons, tabs, icons and navigation in the Instagram screenshots belong to I
 4. Present the findings for Gate 2 before any Foundations work.
 
 ## Approval
-- Decision: Pending
-- Approver:
-- Date:
+- Decision: Approved
+- Approver: Khris
+- Date: 2026-12-22

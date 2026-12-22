@@ -7,3 +7,5 @@
 | D3 | New Figma file "TSVIT DESIGN SYSTEM" in the Personal team | Approved | Owner answer | Khris | 2026-12-22 | Figma |
 | D4 | Ukrainian and English | Approved | Owner answer | Khris | 2026-12-22 | Typography, content |
 | D5 | Core breadth, one light theme with wine-red sections | Approved | Owner answer | Khris | 2026-12-22 | Whole system |
+| D6 | Discovery approved (Gate 1) | Approved | Owner decision card | Khris | 2026-12-22 | Whole project |
+| D7 | Logo is the "Logo" frame in the brand file | Approved | Owner pointed to it | Khris | 2026-12-22 | Logo |
