@@ -22,3 +22,4 @@
 | D18 | Product and content components approved | Approved | Owner decision card | Khris | 2026-12-22 | Product and content section |
 | D19 | Long category sections split into small sections on the same page | Approved | Owner message and decision card | Khris | 2026-12-22 | Components page |
 | D20 | Feedback and overlays components approved | Approved | Owner decision card | Khris | 2026-12-22 | Feedback sections |
+| D21 | Same frame width, padding and gaps in every section; rule added to the generator docs on main | Approved | Owner messages | Khris | 2026-12-22 | Components page, docs |

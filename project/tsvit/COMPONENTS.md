@@ -6,6 +6,7 @@ Figma: "TSVIT DESIGN SYSTEM", page Components. Tokens: `tokens/components.tokens
 - Components page: one Figma section per category (Actions, Inputs, ...). Each component sits in its category, for example dropdowns under Inputs.
 - A category section holds an overview frame (header, "All ... components" table: type, description, options and states), then one "<Name> — Spec" frame per component, stacked.
 - A large category is split into small sections named "<Category> · <Group>", each with its own overview, placed in one row per category (owner request, 2026-12-22).
+- Every overview and spec frame is 2408 wide; section padding and the gap between frames are 80; sections in a row are 200 apart and rows 400 apart (owner request, 2026-12-22).
 - A spec frame: doc header (breadcrumb, title, description, chips) over a grid. Columns: Light and Wine backgrounds, each Medium, Small, Large. Rows: state, then style or type. Below: property combinations for every style and size on both backgrounds.
 
 ## Category 1: Actions (approved 2026-12-22)
