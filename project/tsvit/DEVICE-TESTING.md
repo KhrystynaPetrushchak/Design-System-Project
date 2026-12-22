@@ -39,9 +39,20 @@ Tester and date:
 | SizeSelector | | | | |
 | QuantityStepper | | | | |
 | FileUpload and FileItem | | | | |
+| Header | | | | |
+| MobileMenu and MenuItem | | | | |
+| Footer | | | | |
+| LanguageSwitch | | | | |
+| BottomTabBar | | | | |
+| Sidebar and NavItem | | | | |
+| Tabs | | | | |
+| Breadcrumbs | | | | |
+| Pagination | | | | |
 
 ## Look closely at
-- Calendar on a 360 wide screen: day cells are about 40px, under the 44px touch target.
+- Calendar on a 360 wide screen: day cells are about 40px, under the 44px touch target (accepted by the owner).
+- MobileMenu: focus stays in the menu and returns to the menu button after closing.
+- LanguageSwitch: the Ukrainian and English names are read in the right language.
 - Slider with two thumbs: dragging each one.
 - Dropdown and Combobox: whether VoiceOver and TalkBack follow the highlighted option.
 - DatePicker: focus moving into the calendar and back.

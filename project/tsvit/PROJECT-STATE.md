@@ -1,13 +1,13 @@
 # Project State — TSVIT Lingerie
 
 - Project: TSVIT Lingerie
-- Current phase: Storybook implementation, batches 1 and 2 of 5 built, waiting for owner review of batch 2
+- Current phase: Storybook implementation, batches 1 to 3 of 5 built, waiting for owner review of batch 3 (batch 2 approved; calendar day size on 360 accepted by owner)
 - Selected platforms: Web Mobile first, Web Desktop
 - Theme scope: one light theme with wine-red sections
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: React 19, TypeScript 5.9, Vite 8, Storybook 11 (see `STORYBOOK-PLAN.md`)
-- Current gate: review of Storybook batch 2
-- Next permitted action: owner reviews batch 2 (inputs) before batch 3 (navigation). Real device tests (`DEVICE-TESTING.md`) not run.
+- Current gate: review of Storybook batch 3
+- Next permitted action: owner reviews batch 3 (navigation) before batch 4 (product and content). Real device tests (`DEVICE-TESTING.md`) not run.
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.

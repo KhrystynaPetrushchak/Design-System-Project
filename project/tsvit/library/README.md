@@ -2,7 +2,7 @@
 
 React components and Storybook for the TSVIT Lingerie design system. Version 0.1.0, private.
 
-Status: batches 1 and 2 of 5 (tokens, icons, actions, inputs). Plan: `../STORYBOOK-PLAN.md`.
+Status: batches 1 to 3 of 5 (tokens, icons, actions, inputs, navigation). Plan: `../STORYBOOK-PLAN.md`.
 
 ## Run
 
@@ -49,6 +49,10 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Known limits
 
+- Pagination with many pages wraps to a second line on a 360 screen (Figma draws it 364 wide). The
+  48px targets are kept.
+- The logo file is not in this public repository. Pass it to `Logo`, `Header` and `Footer`; without it
+  the name is set in text.
 - The Figma calendar is 370 wide and does not fit a 360 screen. In code the day cells shrink to about
   40px there, under the 44px touch target. This needs a design decision.
 - Real phone and screen reader tests have not been run; see `../DEVICE-TESTING.md`.
@@ -60,4 +64,5 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Changelog
 
+- 0.2.0: navigation.
 - 0.1.0: tokens, icons, Button, IconButton, TextLink, and the inputs.
