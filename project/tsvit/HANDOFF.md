@@ -1,6 +1,6 @@
 # Figma handoff — TSVIT Lingerie
 
-Figma file "TSVIT DESIGN SYSTEM". Status: all component categories approved; final Figma approval pending (Gate 4).
+Figma file "TSVIT DESIGN SYSTEM". Status: all component categories and the final file approved (Gate 4, 2026-12-22).
 
 ## Page map
 | Page | Contents |

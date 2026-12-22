@@ -1,13 +1,13 @@
 # Project State — TSVIT Lingerie
 
 - Project: TSVIT Lingerie
-- Current phase: owner changes applied (one-row layout, handoff sheets), waiting at Gate 4 (final Figma approval)
+- Current phase: Storybook planning, waiting at Gate 5 (plan approval)
 - Selected platforms: Web Mobile first, Web Desktop
 - Theme scope: one light theme with wine-red sections
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: Unknown
-- Current gate: Component category 1, Actions
-- Next permitted action: wait for final Figma approval (Gate 4) before Storybook planning.
+- Current gate: Gate 5, Storybook plan
+- Next permitted action: wait for Gate 5 approval of `STORYBOOK-PLAN.md` before writing any code.
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.
@@ -37,7 +37,7 @@ See `DISCOVERY.md`, `RESEARCH.md`, `FOUNDATIONS.md`, `SOURCE-REGISTER.md`, `DECI
 | Components: Navigation | Approved | Khris | 2026-12-22 | Decision card |
 | Components: Product and content | Approved | Khris | 2026-12-22 | Decision card |
 | Components: Feedback and overlays | Approved | Khris | 2026-12-22 | Decision card |
-| Components: Checkout and account | Approved | Khris | 2026-12-22 | Owner message | | | |
-| Final Figma | Pending | | | |
+| Components: Checkout and account | Approved | Khris | 2026-12-22 | Owner message |
+| Final Figma | Approved | Khris | 2026-12-22 | Decision card |
 | Storybook plan | Pending | | | |
 | Storybook final | Pending | | | |
