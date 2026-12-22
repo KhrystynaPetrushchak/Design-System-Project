@@ -1,0 +1,159 @@
+.slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tsvit-field-inner-gap);
+}
+.track {
+  position: relative;
+  height: var(--tsvit-size-touch-target-min);
+}
+.track::before,
+.track::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  height: var(--tsvit-space-4);
+  transform: translateY(-50%);
+}
+.track::before {
+  left: 0;
+  right: 0;
+}
+.track::after {
+  left: var(--from);
+  right: calc(100% - var(--to));
+}
+.input {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+}
+.input::-webkit-slider-thumb {
+  appearance: none;
+  border: 0;
+  border-radius: var(--tsvit-radius-pill-default);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.input::-moz-range-thumb {
+  border: 0;
+  border-radius: var(--tsvit-radius-pill-default);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.input:focus-visible {
+  outline: 0;
+}
+.input:focus-visible::-webkit-slider-thumb {
+  outline: var(--tsvit-border-width-focus-ring) solid var(--tsvit-field-focus-ring);
+  outline-offset: var(--tsvit-border-width-focus-offset);
+}
+.input:focus-visible::-moz-range-thumb {
+  outline: var(--tsvit-border-width-focus-ring) solid var(--tsvit-field-focus-ring);
+  outline-offset: var(--tsvit-border-width-focus-offset);
+}
+.disabled .input::-webkit-slider-thumb {
+  cursor: not-allowed;
+}
+.small .input::-webkit-slider-thumb {
+  width: var(--tsvit-control-size-small-box);
+  height: var(--tsvit-control-size-small-box);
+}
+.small .input::-moz-range-thumb {
+  width: var(--tsvit-control-size-small-box);
+  height: var(--tsvit-control-size-small-box);
+}
+.medium .input::-webkit-slider-thumb {
+  width: var(--tsvit-control-size-medium-box);
+  height: var(--tsvit-control-size-medium-box);
+}
+.medium .input::-moz-range-thumb {
+  width: var(--tsvit-control-size-medium-box);
+  height: var(--tsvit-control-size-medium-box);
+}
+.large .input::-webkit-slider-thumb {
+  width: var(--tsvit-control-size-large-box);
+  height: var(--tsvit-control-size-large-box);
+}
+.large .input::-moz-range-thumb {
+  width: var(--tsvit-control-size-large-box);
+  height: var(--tsvit-control-size-large-box);
+}
+.light {
+  color: var(--tsvit-color-text-content-primary);
+}
+.light .track::before {
+  background: var(--tsvit-control-off-border-disabled);
+}
+.light .track::after {
+  background: var(--tsvit-control-on-bg-default);
+}
+.light .input::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-bg-default);
+}
+.light .input:hover::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-bg-hover);
+}
+.light .input:active::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-bg-pressed);
+}
+.light .input:disabled::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-bg-disabled);
+}
+.light .input::-moz-range-thumb {
+  background: var(--tsvit-control-on-bg-default);
+}
+.light .input:hover::-moz-range-thumb {
+  background: var(--tsvit-control-on-bg-hover);
+}
+.light .input:active::-moz-range-thumb {
+  background: var(--tsvit-control-on-bg-pressed);
+}
+.light .input:disabled::-moz-range-thumb {
+  background: var(--tsvit-control-on-bg-disabled);
+}
+.light.disabled .track::after {
+  background: var(--tsvit-control-on-bg-disabled);
+}
+.wine {
+  color: var(--tsvit-color-text-inverse-default);
+}
+.wine .track::before {
+  background: var(--tsvit-control-on-wine-off-border-disabled);
+}
+.wine .track::after {
+  background: var(--tsvit-control-on-wine-on-bg-default);
+}
+.wine .input::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-default);
+}
+.wine .input:hover::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-hover);
+}
+.wine .input:active::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-pressed);
+}
+.wine .input:disabled::-webkit-slider-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-disabled);
+}
+.wine .input::-moz-range-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-default);
+}
+.wine .input:hover::-moz-range-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-hover);
+}
+.wine .input:active::-moz-range-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-pressed);
+}
+.wine .input:disabled::-moz-range-thumb {
+  background: var(--tsvit-control-on-wine-on-bg-disabled);
+}
+.wine.disabled .track::after {
+  background: var(--tsvit-control-on-wine-on-bg-disabled);
+}

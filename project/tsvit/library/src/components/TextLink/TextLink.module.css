@@ -1,0 +1,82 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tsvit-link-gap);
+  border-radius: var(--tsvit-radius-control-default);
+  text-decoration: underline;
+}
+.link svg {
+  width: var(--tsvit-size-icon-sm);
+  height: var(--tsvit-size-icon-sm);
+}
+.link:focus-visible {
+  outline: var(--tsvit-border-width-focus-ring) solid var(--tsvit-link-focus-ring);
+  outline-offset: var(--tsvit-border-width-focus-offset);
+}
+.wine:focus-visible {
+  outline-color: var(--tsvit-link-focus-ring-inverse);
+}
+.link[aria-disabled='true'] {
+  cursor: not-allowed;
+  text-decoration: none;
+}
+.light.default {
+  color: var(--tsvit-link-default-text-default);
+}
+.light.default:visited {
+  color: var(--tsvit-link-default-text-visited);
+}
+.light.default:hover {
+  color: var(--tsvit-link-default-text-hover);
+}
+.light.default:active {
+  color: var(--tsvit-link-default-text-pressed);
+}
+.light.default[aria-disabled='true'] {
+  color: var(--tsvit-link-default-text-disabled);
+}
+.light.neutral {
+  color: var(--tsvit-link-neutral-text-default);
+}
+.light.neutral:visited {
+  color: var(--tsvit-link-neutral-text-visited);
+}
+.light.neutral:hover {
+  color: var(--tsvit-link-neutral-text-hover);
+}
+.light.neutral:active {
+  color: var(--tsvit-link-neutral-text-pressed);
+}
+.light.neutral[aria-disabled='true'] {
+  color: var(--tsvit-link-neutral-text-disabled);
+}
+.wine.default {
+  color: var(--tsvit-link-on-wine-default-text-default);
+}
+.wine.default:visited {
+  color: var(--tsvit-link-on-wine-default-text-visited);
+}
+.wine.default:hover {
+  color: var(--tsvit-link-on-wine-default-text-hover);
+}
+.wine.default:active {
+  color: var(--tsvit-link-on-wine-default-text-pressed);
+}
+.wine.default[aria-disabled='true'] {
+  color: var(--tsvit-link-on-wine-default-text-disabled);
+}
+.wine.neutral {
+  color: var(--tsvit-link-on-wine-neutral-text-default);
+}
+.wine.neutral:visited {
+  color: var(--tsvit-link-on-wine-neutral-text-visited);
+}
+.wine.neutral:hover {
+  color: var(--tsvit-link-on-wine-neutral-text-hover);
+}
+.wine.neutral:active {
+  color: var(--tsvit-link-on-wine-neutral-text-pressed);
+}
+.wine.neutral[aria-disabled='true'] {
+  color: var(--tsvit-link-on-wine-neutral-text-disabled);
+}
