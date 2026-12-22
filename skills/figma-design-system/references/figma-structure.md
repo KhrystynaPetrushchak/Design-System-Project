@@ -28,7 +28,27 @@ Use clearly labeled sections for:
 
 ## Components organization
 
-Group by category and atomic-design level where it improves navigation. Keep naming stable between Figma and code. Use section headings and consistent specimen layouts.
+Group by category. Keep naming stable between Figma and code.
+
+### Keep sections small
+
+Long sections are hard to take in. When a category holds more than about seven components, or its section would become one very long column, split it into groups of related components (for example Inputs: text fields; dropdowns and date; choices; size, quantity and files).
+
+- One Figma section per group, named `<Category> · <Group>`. A small category stays one section named after the category.
+- Each section starts with its own short overview: title, one line of description, and a table of the components in that section (type, description, options and states). Then one `<Name> — Spec` frame per component.
+- Place the sections of one category side by side in one row, and give each category its own row.
+
+### Consistent spacing
+
+Pick the values once and use them in every section. Defaults:
+
+- Every overview and spec frame on the page has the same width (for example 2408).
+- Section padding is the same on all four sides (80), and the gap between frames is the same value (80).
+- Gaps between sections in a row (200) and between rows (400) do not vary.
+- Content narrower than the frame is laid out side by side and wraps inside the same width. Do not shrink the frame to fit it.
+- Doc headers span the full frame width with the same inner padding.
+
+Check widths, padding and gaps with a script before asking for approval.
 
 ## Component specimen layout
 
