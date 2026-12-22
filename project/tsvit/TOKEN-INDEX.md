@@ -1,6 +1,6 @@
 # Token index — TSVIT Lingerie
 
-Generated from the JSON files in `tokens/`. To find a token, search this page for its name, its CSS name or the primitive it uses.
+Generated from the JSON files in `tokens/`. The Figma collections are Color / Primitive, Color / Semantic, Spacing, Typography and Components (empty until components are built). In Figma, raw size and font values sit in a `primitive/` group inside Spacing and Typography. To find a token, search this page for its name, its CSS name or the primitive it uses.
 
 ## Colour roles
 
@@ -266,15 +266,6 @@ Generated from the JSON files in `tokens/`. To find a token, search this page fo
 | type/link-small/size | `--tsvit-type-link-small-size` | 14 | 14 |
 | type/link-small/line-height | `--tsvit-type-link-small-line-height` | 20 | 20 |
 | type/link-small/letter-spacing | `--tsvit-type-link-small-letter-spacing` | 0 | 0 |
-| type/collection-large/size | `--tsvit-type-collection-large-size` | 18 | 20 |
-| type/collection-large/line-height | `--tsvit-type-collection-large-line-height` | 24 | 26 |
-| type/collection-large/letter-spacing | `--tsvit-type-collection-large-letter-spacing` | 0 | 0 |
-| type/collection-medium/size | `--tsvit-type-collection-medium-size` | 14 | 16 |
-| type/collection-medium/line-height | `--tsvit-type-collection-medium-line-height` | 18 | 22 |
-| type/collection-medium/letter-spacing | `--tsvit-type-collection-medium-letter-spacing` | 0 | 0 |
-| type/collection-small/size | `--tsvit-type-collection-small-size` | 12 | 12 |
-| type/collection-small/line-height | `--tsvit-type-collection-small-line-height` | 16 | 16 |
-| type/collection-small/letter-spacing | `--tsvit-type-collection-small-letter-spacing` | 0 | 0 |
 
 ## Fonts
 
@@ -282,7 +273,6 @@ Generated from the JSON files in `tokens/`. To find a token, search this page fo
 |---|---|---|---|
 | font/family/display | `--tsvit-font-family-display` | Space Grotesk | Inter |
 | font/family/text | `--tsvit-font-family-text` | Space Grotesk | Inter |
-| font/family/collection | `--tsvit-font-family-collection` | Space Mono | Inter |
 
 ## Contrast pairs checked
 

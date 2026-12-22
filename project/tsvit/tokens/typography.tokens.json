@@ -1,5 +1,674 @@
 {
-  "$description": "Tier 2. Text metrics per level. $value is the mobile mode.",
+  "$description": "Figma collection \"Typography\". Raw font values, text metrics per level (modes mobile and desktop) and font per language (modes english and ukrainian).",
+  "font": {
+    "size": {
+      "10": {
+        "$type": "dimension",
+        "$value": {
+          "value": 10,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-10"
+          }
+        }
+      },
+      "12": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-12"
+          }
+        }
+      },
+      "13": {
+        "$type": "dimension",
+        "$value": {
+          "value": 13,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-13"
+          }
+        }
+      },
+      "14": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-14"
+          }
+        }
+      },
+      "16": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-16"
+          }
+        }
+      },
+      "18": {
+        "$type": "dimension",
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-18"
+          }
+        }
+      },
+      "20": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-20"
+          }
+        }
+      },
+      "22": {
+        "$type": "dimension",
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-22"
+          }
+        }
+      },
+      "24": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-24"
+          }
+        }
+      },
+      "26": {
+        "$type": "dimension",
+        "$value": {
+          "value": 26,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-26"
+          }
+        }
+      },
+      "28": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-28"
+          }
+        }
+      },
+      "30": {
+        "$type": "dimension",
+        "$value": {
+          "value": 30,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-30"
+          }
+        }
+      },
+      "32": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-32"
+          }
+        }
+      },
+      "36": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-36"
+          }
+        }
+      },
+      "40": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-40"
+          }
+        }
+      },
+      "44": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-44"
+          }
+        }
+      },
+      "52": {
+        "$type": "dimension",
+        "$value": {
+          "value": 52,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-52"
+          }
+        }
+      },
+      "64": {
+        "$type": "dimension",
+        "$value": {
+          "value": 64,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-size-64"
+          }
+        }
+      }
+    },
+    "line-height": {
+      "14": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-14"
+          }
+        }
+      },
+      "16": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-16"
+          }
+        }
+      },
+      "18": {
+        "$type": "dimension",
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-18"
+          }
+        }
+      },
+      "20": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-20"
+          }
+        }
+      },
+      "22": {
+        "$type": "dimension",
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-22"
+          }
+        }
+      },
+      "24": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-24"
+          }
+        }
+      },
+      "26": {
+        "$type": "dimension",
+        "$value": {
+          "value": 26,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-26"
+          }
+        }
+      },
+      "28": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-28"
+          }
+        }
+      },
+      "30": {
+        "$type": "dimension",
+        "$value": {
+          "value": 30,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-30"
+          }
+        }
+      },
+      "32": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-32"
+          }
+        }
+      },
+      "34": {
+        "$type": "dimension",
+        "$value": {
+          "value": 34,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-34"
+          }
+        }
+      },
+      "36": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-36"
+          }
+        }
+      },
+      "38": {
+        "$type": "dimension",
+        "$value": {
+          "value": 38,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-38"
+          }
+        }
+      },
+      "42": {
+        "$type": "dimension",
+        "$value": {
+          "value": 42,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-42"
+          }
+        }
+      },
+      "46": {
+        "$type": "dimension",
+        "$value": {
+          "value": 46,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-46"
+          }
+        }
+      },
+      "50": {
+        "$type": "dimension",
+        "$value": {
+          "value": 50,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-50"
+          }
+        }
+      },
+      "58": {
+        "$type": "dimension",
+        "$value": {
+          "value": 58,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-58"
+          }
+        }
+      },
+      "60": {
+        "$type": "dimension",
+        "$value": {
+          "value": 60,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-60"
+          }
+        }
+      },
+      "72": {
+        "$type": "dimension",
+        "$value": {
+          "value": 72,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-line-height-72"
+          }
+        }
+      }
+    },
+    "letter-spacing": {
+      "0": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-0"
+          }
+        }
+      },
+      "1": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-1"
+          }
+        }
+      },
+      "2": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-2"
+          }
+        }
+      },
+      "3": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-3"
+          }
+        }
+      },
+      "4": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-4"
+          }
+        }
+      },
+      "5": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-letter-spacing-5"
+          }
+        }
+      }
+    },
+    "weight": {
+      "light": {
+        "$type": "fontWeight",
+        "$value": 300,
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-weight-light"
+          }
+        }
+      },
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-weight-regular"
+          }
+        }
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-weight-medium"
+          }
+        }
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-weight-semibold"
+          }
+        }
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-weight-bold"
+          }
+        }
+      }
+    },
+    "family": {
+      "space-grotesk": {
+        "$type": "fontFamily",
+        "$value": "Space Grotesk",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Verified",
+            "css": "--tsvit-font-family-space-grotesk"
+          }
+        }
+      },
+      "inter": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-family-inter"
+          }
+        }
+      },
+      "display": {
+        "$type": "fontFamily",
+        "$value": "{font.family.space-grotesk}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-family-display",
+            "modes": {
+              "english": "{font.family.space-grotesk}",
+              "ukrainian": "{font.family.inter}"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": "{font.family.space-grotesk}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-font-family-text",
+            "modes": {
+              "english": "{font.family.space-grotesk}",
+              "ukrainian": "{font.family.inter}"
+            }
+          }
+        }
+      }
+    }
+  },
   "type": {
     "display-large": {
       "size": {
@@ -917,138 +1586,6 @@
           "tsvit.meta": {
             "status": "Proposed",
             "css": "--tsvit-type-link-small-letter-spacing",
-            "modes": {
-              "mobile": "{font.letter-spacing.0}",
-              "desktop": "{font.letter-spacing.0}"
-            }
-          }
-        }
-      }
-    },
-    "collection-large": {
-      "size": {
-        "$type": "dimension",
-        "$value": "{font.size.18}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-large-size",
-            "modes": {
-              "mobile": "{font.size.18}",
-              "desktop": "{font.size.20}"
-            }
-          }
-        }
-      },
-      "line-height": {
-        "$type": "dimension",
-        "$value": "{font.line-height.24}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-large-line-height",
-            "modes": {
-              "mobile": "{font.line-height.24}",
-              "desktop": "{font.line-height.26}"
-            }
-          }
-        }
-      },
-      "letter-spacing": {
-        "$type": "dimension",
-        "$value": "{font.letter-spacing.0}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-large-letter-spacing",
-            "modes": {
-              "mobile": "{font.letter-spacing.0}",
-              "desktop": "{font.letter-spacing.0}"
-            }
-          }
-        }
-      }
-    },
-    "collection-medium": {
-      "size": {
-        "$type": "dimension",
-        "$value": "{font.size.14}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-medium-size",
-            "modes": {
-              "mobile": "{font.size.14}",
-              "desktop": "{font.size.16}"
-            }
-          }
-        }
-      },
-      "line-height": {
-        "$type": "dimension",
-        "$value": "{font.line-height.18}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-medium-line-height",
-            "modes": {
-              "mobile": "{font.line-height.18}",
-              "desktop": "{font.line-height.22}"
-            }
-          }
-        }
-      },
-      "letter-spacing": {
-        "$type": "dimension",
-        "$value": "{font.letter-spacing.0}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-medium-letter-spacing",
-            "modes": {
-              "mobile": "{font.letter-spacing.0}",
-              "desktop": "{font.letter-spacing.0}"
-            }
-          }
-        }
-      }
-    },
-    "collection-small": {
-      "size": {
-        "$type": "dimension",
-        "$value": "{font.size.12}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-small-size",
-            "modes": {
-              "mobile": "{font.size.12}",
-              "desktop": "{font.size.12}"
-            }
-          }
-        }
-      },
-      "line-height": {
-        "$type": "dimension",
-        "$value": "{font.line-height.16}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-small-line-height",
-            "modes": {
-              "mobile": "{font.line-height.16}",
-              "desktop": "{font.line-height.16}"
-            }
-          }
-        }
-      },
-      "letter-spacing": {
-        "$type": "dimension",
-        "$value": "{font.letter-spacing.0}",
-        "$extensions": {
-          "tsvit.meta": {
-            "status": "Proposed",
-            "css": "--tsvit-type-collection-small-letter-spacing",
             "modes": {
               "mobile": "{font.letter-spacing.0}",
               "desktop": "{font.letter-spacing.0}"

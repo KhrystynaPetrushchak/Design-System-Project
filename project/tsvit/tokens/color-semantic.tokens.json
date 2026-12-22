@@ -1,5 +1,5 @@
 {
-  "$description": "Tier 2. Colour roles. Grammar: color.<element>.<role>.<variant>. One light theme.",
+  "$description": "Figma collection \"Color / Semantic\". Grammar: color.<element>.<role>.<variant>. One light theme.",
   "color": {
     "bg": {
       "neutral": {

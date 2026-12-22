@@ -7,17 +7,17 @@ Status: submitted for Gate 3 approval, 2026-12-22. Version 0.1 was returned with
 - Figma: "TSVIT DESIGN SYSTEM", pages Cover and 🎨 Foundations
 
 ## Structure
-| Tier | JSON file | Figma collection | Modes | Count |
-|---|---|---|---|---|
-| 1. Primitives | `1-primitives` | 1 Primitives (hidden from pickers) | Value | 168 |
-| 2. Colour roles | `2-semantic-color` | 2 Color | Light | 145 |
-| 2. Spacing, size, shape, grid, motion, layers | `2-semantic-layout` | 2 Layout | Mobile, Desktop | 42 |
-| 2. Text metrics | `2-semantic-typography` | 2 Typography | Mobile, Desktop | 72 |
-| 2. Fonts | `2-semantic-language` | 2 Language | English, Ukrainian | 3 |
-| Text styles | `3-text-styles` | 111 local text styles | follow the modes | 111 |
-| 3. Component tokens | not yet | added with each component group | | 0 |
+Reorganised on 2026-12-22 to the collection layout Khris showed.
 
-Also in Figma: 3 elevation effect styles and 3 grid styles.
+| Figma collection | JSON file | What is in it | Modes | Count |
+|---|---|---|---|---|
+| 🎨 Color / Primitive | `color-primitive` | Raw colour scales, hidden from pickers | Value | 67 |
+| 🎨 Color / Semantic | `color-semantic` | Colour roles | Light | 145 |
+| 📐 Spacing | `spacing` | Spacing, sizes, shape, grid, motion, layers | Mobile, Desktop | 92 |
+| 🔤 Typography | `typography` | Font values, text metrics, font per language | Mobile EN, Desktop EN, Mobile UA, Desktop UA | 115 |
+| 🧩 Components | not yet | Component tokens, added with each component group | Light | 0 |
+
+In Figma the raw values inside Spacing and Typography sit in a `primitive/` group. There are 105 text styles (`text-styles`), 3 elevation effect styles and 3 grid styles.
 
 ## Naming
 Colour: `color/<element>/<role>/<variant>`.
@@ -30,17 +30,17 @@ Other tokens: `<category>/<group>/<name>`, for example `space/layout/gutter`. Fi
 State coverage: default, hover and pressed are colour tokens for every role; selected for neutral and brand; disabled and focus are shared; error, success, warning and info are roles. Loading and read-only need no colour of their own and are defined with the components.
 
 ## Text system
-Display (Large, Medium, Small), Heading (H1 to H6), Body (B1 to B6), Label and Link (Large, Medium, Small), each in Light, Regular, Medium, SemiBold and Bold. Collection (Large, Medium, Small) in Regular and Bold, because Space Mono has only those two.
+Display (Large, Medium, Small), Heading (H1 to H6), Body (B1 to B6), Label and Link (Large, Medium, Small), each in Light, Regular, Medium, SemiBold and Bold. The Collection text styles (Space Mono) were removed at Khris's request on 2026-12-22.
 
 ## Verified and proposed
-Verified from the brand file: wine 500 to 900; neutral 0, 100, 200, 800, 900; Space Grotesk; Space Mono; capitals with wide spacing; square corners; flat surfaces.
+Verified from the brand file: wine 500 to 900; neutral 0, 100, 200, 800, 900; Space Grotesk; Space Mono in the brand file (not used in the system); capitals with wide spacing; square corners; flat surfaces.
 Proposed: all other colours, the four status families, all sizes and weights, spacing, motion, layers, shadows, breakpoints, Inter for Ukrainian.
 
 ## Checks run
 | Check | Result |
 |---|---|
 | References between tokens | None missing |
-| Figma compared with the token definitions (430 variables, 111 text styles) | Identical names and references |
+| Figma compared with the token definitions (419 variables, 105 text styles) | Identical names and references |
 | Contrast, 132 text and outline pairs | All pass (listed in `TOKEN-INDEX.md`) |
 | Colours on the Foundations page linked to variables | All |
 | Text on the Foundations page using a shared style | All |
