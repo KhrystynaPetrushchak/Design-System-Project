@@ -1,13 +1,13 @@
 # Project State — TSVIT Lingerie
 
 - Project: TSVIT Lingerie
-- Current phase: Phase 4, Components complete; Figma handoff written
+- Current phase: Figma QA done, waiting at Gate 4 (final Figma approval)
 - Selected platforms: Web Mobile first, Web Desktop
 - Theme scope: one light theme with wine-red sections
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: Unknown
 - Current gate: Component category 1, Actions
-- Next permitted action: wait for the owner to wait for final Figma approval (Gate 4) before Storybook planning.
+- Next permitted action: wait for final Figma approval (Gate 4) before Storybook planning.
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.
