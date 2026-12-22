@@ -61,7 +61,7 @@ For every approved category:
 - Organize components into clear sections and family groupings.
 - Use a documentation section for every component: description/rules first, visual matrix/specimens second.
 - Keep the approved page order, with a `-` divider page between each pair: 🌸 Cover, 🎨 Foundations, 🧩 Components, 📘 Handoff & Documentation.
-- Lay out the Components page in small sections with identical widths, padding and gaps (see `references/figma-structure.md`).
+- Lay out the Components page as one row of titled columns with identical widths, padding and gaps, and give every component its own handoff sheet (see `references/figma-structure.md`).
 
 ### 5. Component specimen matrix
 For each component, show relevant:

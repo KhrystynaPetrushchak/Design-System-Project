@@ -6,9 +6,9 @@
 - [ ] Cover includes project scope and source summary.
 - [ ] Foundations includes relevant styles, variables, and token documentation.
 - [ ] Components grouped and navigable.
-- [ ] Large categories are split into small sections, each with its own overview, one row per category.
-- [ ] All overview and spec frames share one width; section padding and gaps are identical everywhere (checked by script).
-- [ ] Handoff documentation covers each created component.
+- [ ] Components sit in one row, one column per group, each under its own title banner.
+- [ ] All banners and spec frames share one width; section padding and gaps are identical everywhere (checked by script).
+- [ ] Every created component has its own handoff sheet, with untested behaviour labelled as proposed.
 
 ## Evidence and approvals
 - [ ] Every material decision has evidence or approval.

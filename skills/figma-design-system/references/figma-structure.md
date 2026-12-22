@@ -30,21 +30,22 @@ Use clearly labeled sections for:
 
 Group by category. Keep naming stable between Figma and code.
 
-### Keep sections small
+### One row of columns
 
-Long sections are hard to take in. When a category holds more than about seven components, or its section would become one very long column, split it into groups of related components (for example Inputs: text fields; dropdowns and date; choices; size, quantity and files).
+Lay the page out as one left-to-right row, so people can scan it column by column.
 
-- One Figma section per group, named `<Category> · <Group>`. A small category stays one section named after the category.
-- Each section starts with its own short overview: title, one line of description, and a table of the components in that section (type, description, options and states). Then one `<Name> — Spec` frame per component.
-- Place the sections of one category side by side in one row, and give each category its own row.
+- One column (Figma section) per component family or group, for example `Actions`, `Text fields`, `Choices`. Split a family when its column would become very long.
+- Each column starts with a title banner: a light brand fill, a dashed brand border and the group name in large brand-coloured text.
+- Below the banner, stack one `<Name> — Spec` frame per component. Do not add overview tables above them.
+- All columns are top aligned and keep the same order as the handoff page.
 
 ### Consistent spacing
 
-Pick the values once and use them in every section. Defaults:
+Pick the values once and use them in every column. Defaults:
 
-- Every overview and spec frame on the page has the same width (for example 2408).
+- Every banner and spec frame on the page has the same width (for example 2408).
 - Section padding is the same on all four sides (80), and the gap between frames is the same value (80).
-- Gaps between sections in a row (200) and between rows (400) do not vary.
+- The gap between columns (200) does not vary.
 - Content narrower than the frame is laid out side by side and wraps inside the same width. Do not shrink the frame to fit it.
 - Doc headers span the full frame width with the same inner padding.
 
@@ -61,7 +62,22 @@ For each component:
 
 ## Handoff organization
 
-Include component specifications, token maps, accessibility notes, responsive rules, source register, omissions, decisions, and implementation mapping.
+Include token maps, accessibility notes, responsive rules, source register, omissions, decisions, and implementation mapping.
+
+Specify components as one handoff sheet per component (not one shared table), grouped as on the Components page. Each sheet has, in this order:
+
+1. Header: name, description, variant and property counts.
+2. Preview: the default variant on every supported background or theme.
+3. Usage and accessibility guidance.
+4. Anatomy and spacing: redlines for each size with a measurement table (element, property, value, token).
+5. Properties: name, type, values, default.
+6. Tokens: every bound variable, what it aliases, its value and where it is used.
+7. States and transitions.
+8. Keyboard and ARIA.
+9. Content and edge cases.
+10. Developer API.
+
+Read measurements, properties and tokens from the components by script. Label behaviour that has not been built or tested as proposed.
 
 ## Naming
 
