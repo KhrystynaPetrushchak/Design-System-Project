@@ -780,6 +780,16 @@
               "css": "--tsvit-color-text-inverse-secondary"
             }
           }
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.white-alpha.56}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-color-text-inverse-disabled"
+            }
+          }
         }
       },
       "success": {
