@@ -27,7 +27,7 @@ Create the approved product design system directly in Figma using the available 
 - Ask approval before destructive edits or changes to existing shared libraries.
 
 ### 2. Foundations
-Build only approved foundations:
+Read `references/foundations-completeness.md` first and build everything it lists:
 - Color primitives and semantic mappings.
 - Typography styles.
 - Spacing, sizing, grid, breakpoints, radii, borders, elevation, motion, and other relevant foundations.
@@ -35,7 +35,7 @@ Build only approved foundations:
 - Token descriptions and source references.
 - Links/indexes to component families.
 
-Use Primitives → Semantic → Components. Do not use component-specific tokens before the semantic layer is approved. Use 0–900 color ramps only where justified; distinguish sampled values from proposed interpolations. Typography labels such as H1–H6 and B1–B6 are naming conventions, not a license to invent unsupported typefaces or values.
+Use Primitives → Semantic → Components. Do not use component-specific tokens before the semantic layer is approved. Build full color ramps; distinguish sampled values from proposed interpolations. Typography labels such as H1–H6 and B1–B6 are naming conventions, not a license to invent unsupported typefaces or values.
 
 ### 3. Component architecture
 For every approved category:
@@ -60,7 +60,8 @@ For every approved category:
 - Use token references instead of arbitrary local fills, strokes, text styles, radii, and spacing.
 - Organize components into clear sections and family groupings.
 - Use a documentation section for every component: description/rules first, visual matrix/specimens second.
-- Keep the approved page order: Cover, 🎨 Foundations, Components, Handoff & Documentation.
+- Keep the approved page order, with a `-` divider page between each pair: 🌸 Cover, 🎨 Foundations, 🧩 Components, 📘 Handoff & Documentation.
+- Lay out the Components page as one row of titled columns with identical widths, padding and gaps, and give every component its own handoff sheet (see `references/figma-structure.md`).
 
 ### 5. Component specimen matrix
 For each component, show relevant:
@@ -125,3 +126,7 @@ Stop and request owner input if:
 - A proposed design change materially affects approved branding.
 - An approved component/token must be changed.
 - A required platform behavior cannot be inferred safely.
+
+## Verification
+
+Before any component or final approval, follow `references/verification.md` in full.

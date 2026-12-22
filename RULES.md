@@ -29,7 +29,7 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 17. Evaluate component categories against product evidence and approved scope.
 18. Build only relevant components.
 19. Do not create `Not Applicable` components or empty placeholders.
-20. Report omitted components and explain the reason to the human executor.
+20. Report omitted components and explain the reason to the human executor. Show the list before research approval and omit only what the owner agrees to leave out; anything the owner does not agree to omit stays in scope.
 21. Do not create variants merely to inflate coverage.
 22. Do not create arbitrary component properties. Every property must have a clear user need and predictable effect.
 
@@ -44,8 +44,13 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 29. Use DTCG-compatible JSON as canonical exchange format unless an exception is approved.
 30. Generate only technology exports relevant to the approved project.
 31. Do not create a second theme unless it is evidenced or explicitly approved.
-32. Do not claim a complete 0–900 scale is brand-authentic if some steps were algorithmically derived. Mark derived steps Proposed and obtain approval.
-33. Typography naming such as H1–H6 and B1–B6 is a suggested taxonomy, not permission to invent unsupported font choices or scale values.
+32. Always build complete colour scales. Do not claim a scale is brand-authentic if some steps were derived. Mark derived steps Proposed and obtain approval at the Foundations gate.
+33. Build the full text system (Display, H1–H6, B1–B6, Label, Link, each with all weights). This is not permission to invent font choices; unevidenced sizes are Proposed.
+
+### Completeness
+- Follow `skills/figma-design-system/references/foundations-completeness.md`. A missing item needs a recorded reason and the owner's agreement.
+- Status colours (success, warning, error, information) and all interaction states are required. Creating them as Proposed values does not violate rule 8.
+- Rule 21 limits decorative variants. It never justifies leaving out states, scales or text styles.
 
 ## E. Figma construction
 
@@ -56,7 +61,7 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 38. Create Component Sets for coherent variant families.
 39. Add meaningful descriptions to components and variables.
 40. Use consistent, human-readable names for pages, sections, layers, components, properties, and variables.
-41. Keep the approved page structure: Cover, 🎨 Foundations, Components, Handoff & Documentation.
+41. Keep the approved page structure, with a `-` divider page between each pair: 🌸 Cover, 🎨 Foundations, 🧩 Components, 📘 Handoff & Documentation. Lay components out in one left-to-right row, one column per component group under its own title banner, with the same frame width, padding and gaps everywhere. Give every component its own handoff sheet.
 42. Verify object creation and relationships through the available Figma integration; do not infer success from a tool call request.
 43. If MCP cannot perform an operation, report it and request an approved workaround.
 44. Never overwrite or delete existing user assets without explicit authorization.
@@ -99,3 +104,11 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 69. Report tool, access, and source limitations.
 70. Prefer a small number of clear, well-structured decisions over long lists of arbitrary options.
 71. If an action is destructive, irreversible, externally visible, or changes a shared library, obtain explicit approval immediately before the action.
+
+## J. Verification depth
+
+72. Check Figma in detail before every approval gate, following `skills/figma-design-system/references/verification.md`: every component, variant and state, by script for values and by screenshot for appearance. Sampling is not enough.
+73. Compare code with Figma by measured values (size, spacing, colour, type, border), not by eye.
+74. Testing on real phones or with screen readers is not a required step or approval gate. Do it only when the owner asks for it.
+75. Emulation, automated accessibility scans and simulated screen readers are not real-device or screen-reader tests. Never report them as such.
+76. When nobody ran those tests, the final report says in one line that real devices and screen readers were not tested.

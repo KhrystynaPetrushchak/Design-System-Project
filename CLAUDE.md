@@ -28,7 +28,7 @@ Read relevant references linked from each Skill before performing the correspond
 - Never make final decisions reserved for the human project owner.
 - Obtain explicit approval at every gate defined in `WORKFLOW.md`.
 - Do not proceed past a blocked approval gate.
-- Build only components relevant to the product and approved scope. Do not create `Not Applicable` components; list omitted components and explain why in the project report.
+- Build only components relevant to the product and approved scope. Do not create `Not Applicable` components; list omitted components and explain why in the project report. Show that list to the owner before research approval, and omit only what the owner agrees to leave out.
 - Use one token source of truth. Figma, exported token files, and Storybook must remain aligned.
 - Every component must use the appropriate tokens. Avoid unexplained hardcoded visual values.
 - Accessibility, responsive behavior, maintainability, and rational component APIs are requirements, not optional polish.
@@ -82,10 +82,13 @@ Ask for an explicit approval or requested changes. Silence, continued conversati
 
 The expected Figma file structure is:
 
-1. `Cover`
-2. `🎨 Foundations`
-3. `Components`
-4. `Handoff & Documentation`
+1. `🌸 Cover`
+2. `-` (divider page)
+3. `🎨 Foundations`
+4. `-` (divider page)
+5. `🧩 Components`
+6. `-` (divider page)
+7. `📘 Handoff & Documentation`
 
 The Storybook deliverable is both:
 - a working, reusable frontend component library suitable for integration, and

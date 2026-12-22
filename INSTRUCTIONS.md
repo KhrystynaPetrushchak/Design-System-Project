@@ -50,7 +50,8 @@ Ask for supported viewport ranges or device targets if known. If not known, prop
 ### 2.4 Design-system questions
 
 Ask for:
-- Desired breadth: Core, Extended, Advanced.
+- Desired breadth: Core, Extended, Advanced (this limits components, not Foundations).
+- A reference for the expected text styles, token naming and file structure (screenshot or file).
 - Existing design-system maturity and any existing libraries.
 - Brand constraints and non-negotiable visual elements.
 - Light/Dark theme expectations.
@@ -120,9 +121,9 @@ For each important design decision, keep a trace to evidence or approval. A scre
 
 ## 4. Figma deliverables
 
-Create one organized Figma file with the following pages, preserving this order:
+Create one organized Figma file with the following pages, preserving this order, with a page named `-` between each pair as a divider:
 
-### 4.1 Cover
+### 4.1 🌸 Cover
 
 Include:
 - Product name and approved brand assets.
@@ -133,6 +134,8 @@ Include:
 - Links to Foundations, Components, and Handoff & Documentation.
 - Research basis and source summary.
 - Clear distinction between approved and pending work.
+
+Set the canvas background of the Cover page to the same colour as the cover frame, so the cover reads as one surface.
 
 Do not invent a logo or brand asset. If no approved asset is available, use a neutral typographic cover and request approval for any proposed treatment.
 
@@ -151,9 +154,9 @@ Include:
 - Links to component documentation and relevant component sets.
 - Explanation of what the system is based on: source observations, official guidelines, owner decisions, and approved proposals.
 
-Do not force a 0–900 palette if the evidence or product needs do not support it. If using the requested scale, document generated/interpolated steps as Proposed unless directly evidenced. Never imply that a sampled website color proves a complete palette.
+Foundations must be complete: build full colour scales, status colours, the full text system and every state, as defined in `skills/figma-design-system/references/foundations-completeness.md`. Document generated or interpolated values as Proposed unless directly evidenced. Never imply that a sampled website color proves a complete palette.
 
-### 4.3 Components
+### 4.3 🧩 Components
 
 Organize by meaningful component families and atomic-design levels:
 - Atoms: foundational controls and simple UI elements.
@@ -179,7 +182,7 @@ B. Component specimens:
 
 Use the supplied reference image as a visual organization reference: each component section should present explanatory documentation alongside a systematic visual matrix of variants/states. Do not copy its visual styling unless it belongs to the target brand.
 
-### 4.4 Handoff & Documentation
+### 4.4 📘 Handoff & Documentation
 
 For every created component, document:
 - Name and category/atomic level.
@@ -203,7 +206,7 @@ Provide a section for token documentation, export mapping, source register, deci
 
 Review the complete category inventory in `skills/figma-design-system/references/component-guidelines.md`. Evaluate each category for relevance to the product. Build only relevant components within approved scope.
 
-Do not create empty placeholders or `Not Applicable` components. Instead, maintain an **Omitted Components & Rationale** report for the human executor, listing:
+Do not create empty placeholders or `Not Applicable` components. Instead, maintain an **Omitted Components & Rationale** report for the human executor, shown before research approval so that only components the owner agrees to leave out are omitted, listing:
 - Component/category not created.
 - Reason (not evidenced, not needed by product, out of scope, duplicate, or blocked by missing decision).
 - Evidence or reasoning.
