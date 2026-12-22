@@ -57,12 +57,25 @@ Tester and date:
 | Accordion | | | | |
 | Avatar | | | | |
 | Skeleton | | | | |
+| BasketDrawer and BagItem | | | | |
+| Dialog | | | | |
+| Notice | | | | |
+| EmptyState | | | | |
+| Popover | | | | |
+| Tooltip | | | | |
+| CheckoutStepper | | | | |
+| CardPaymentForm | | | | |
+| AccountPages | | | | |
+| OrderRow | | | | |
 
 ## Look closely at
 - Calendar on a 360 wide screen: day cells are about 40px, under the 44px touch target (accepted by the owner).
 - MobileMenu: focus stays in the menu and returns to the menu button after closing.
 - ImageGallery: swiping the photo does not fight page scrolling; dots are small (24px targets).
 - Price on sale: both prices are read as "Price" and "Was".
+- Dialog and BasketDrawer: bottom sheet on a phone, focus stays inside, closing returns focus.
+- Forms: the right keyboard and autofill appear for email, password and card fields.
+- Notice: errors and warnings are announced without moving focus.
 - LanguageSwitch: the Ukrainian and English names are read in the right language.
 - Slider with two thumbs: dragging each one.
 - Dropdown and Combobox: whether VoiceOver and TalkBack follow the highlighted option.

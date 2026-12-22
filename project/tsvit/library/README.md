@@ -2,7 +2,8 @@
 
 React components and Storybook for the TSVIT Lingerie design system. Version 0.1.0, private.
 
-Status: batches 1 to 4 of 5 (tokens, icons, actions, inputs, navigation, product and content). Plan: `../STORYBOOK-PLAN.md`.
+Status: all 5 batches built (tokens, icons, actions, inputs, navigation, product and content,
+feedback, checkout and account). Waiting for the owner's final review; not published or deployed. Plan: `../STORYBOOK-PLAN.md`.
 
 ## Run
 
@@ -49,6 +50,10 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Known limits
 
+- `CardPaymentForm` is a layout only: it does not validate, store or send card data. For real
+  payments use the payment provider's hosted fields, so card numbers never touch the shop.
+- The size guide has no measurements yet, and there is no authentication logic in `AccountPages`.
+- `Popover` and `Tooltip` have no arrow and do not reposition themselves near screen edges.
 - `OrderSteps` is 164 tall at 1280, Figma draws 156: the code uses the larger desktop heading sizes.
 - `ImageGallery` has no zoom. Product photos are not in the repository, so stories show placeholders.
 - Pagination with many pages wraps to a second line on a 360 screen (Figma draws it 364 wide). The
@@ -66,6 +71,7 @@ One folder per component with the component, its CSS module, stories and `index.
 
 ## Changelog
 
+- 0.4.0: feedback, checkout and account.
 - 0.3.0: product and content.
 - 0.2.0: navigation.
 - 0.1.0: tokens, icons, Button, IconButton, TextLink, and the inputs.

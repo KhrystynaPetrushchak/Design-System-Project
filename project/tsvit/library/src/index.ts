@@ -22,6 +22,7 @@ export * from './components/QuantityStepper';
 export * from './components/FileUpload';
 export * from './components/Nav';
 export * from './components/Content';
+export * from './components/Commerce';
 export * from './icons/Icon';
 export * from './icons/paths';
 export type { Size, Surface, Variant } from './components/classes';
