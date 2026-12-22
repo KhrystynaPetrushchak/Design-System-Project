@@ -14,7 +14,7 @@ No phase may be skipped. Approval gates are hard stops.
 - Verify Figma access and target workspace/file permissions.
 - Identify available research/browser tools.
 - Do not install dependencies, create remote resources, publish libraries, or overwrite assets without permission.
-- Create `project/PROJECT-STATE.md`, `project/SOURCE-REGISTER.md`, `project/DECISION-LOG.md`, and `project/OMITTED-COMPONENTS.md`.
+- Create `project/<name>/PROJECT-STATE.md`, `project/<name>/SOURCE-REGISTER.md`, `project/<name>/DECISION-LOG.md`, and `project/<name>/OMITTED-COMPONENTS.md`.
 
 ### Exit criteria
 - Tool capability and access report exists.
@@ -27,8 +27,8 @@ No phase may be skipped. Approval gates are hard stops.
 Ask the Discovery questions from `INSTRUCTIONS.md`. Gather product, audience, platform, design-system, technology, delivery, and governance requirements. Ask for explicit platform selection every project.
 
 ### Outputs
-- `project/DISCOVERY.md`
-- `project/PROJECT-STATE.md`
+- `project/<name>/DISCOVERY.md`
+- `project/<name>/PROJECT-STATE.md`
 - Initial scope and risk register.
 - Unanswered questions list.
 
@@ -188,6 +188,8 @@ Deliver:
 - QA/accessibility results and test limitations.
 - Approval and decision logs.
 - Version, change summary, and known issues.
+
+After final approval, move `project/<name>/` from `drafts` to `projects` and check there that the tests and builds still pass (RULES.md rules 77 to 82).
 
 ## Change control
 

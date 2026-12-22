@@ -13,6 +13,8 @@ Run this before each component approval and again before final Figma approval. C
 - Frame widths, padding and gaps on each page are identical.
 - Token values in Figma match the exported files.
 
+- Every mobile component fits a 360 wide screen; a wider one is reported before approval, not found in code.
+
 ## By screenshot
 - Look at every component sheet at a readable scale, on every background it supports.
 - Look at long text, Ukrainian and English, empty, error and loading content.
