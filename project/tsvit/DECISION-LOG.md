@@ -24,3 +24,5 @@
 | D20 | Feedback and overlays components approved | Approved | Owner decision card | Khris | 2026-12-22 | Feedback sections |
 | D21 | Same frame width, padding and gaps in every section; rule added to the generator docs on main | Approved | Owner messages | Khris | 2026-12-22 | Components page, docs |
 | D22 | Checkout and account approved; all component categories done | Approved | Owner message | Khris | 2026-12-22 | Components page |
+| D23 | Components in one row of columns with title banners (replaces D19 rows and overviews) | Requested | Owner message and example | Khris | 2026-12-22 | Components page |
+| D24 | Handoff page rebuilt as one sheet per component | Requested | Owner message and example | Khris | 2026-12-22 | Handoff page |
