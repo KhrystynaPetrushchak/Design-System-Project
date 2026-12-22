@@ -594,6 +594,20 @@
             }
           }
         }
+      },
+      "multiline": {
+        "$type": "dimension",
+        "$value": "{space.96}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-size-control-multiline",
+            "modes": {
+              "mobile": "{space.96}",
+              "desktop": "{space.96}"
+            }
+          }
+        }
       }
     },
     "icon": {

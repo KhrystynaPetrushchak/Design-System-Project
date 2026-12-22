@@ -268,6 +268,16 @@
               "css": "--tsvit-color-bg-inverse-solid-pressed"
             }
           }
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{color.red.100}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-color-bg-inverse-error"
+            }
+          }
         }
       },
       "success": {
@@ -788,6 +798,16 @@
             "tsvit.meta": {
               "status": "Proposed",
               "css": "--tsvit-color-text-inverse-disabled"
+            }
+          }
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{color.red.100}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-color-text-inverse-error"
             }
           }
         }
@@ -1384,6 +1404,16 @@
             "tsvit.meta": {
               "status": "Proposed",
               "css": "--tsvit-color-border-inverse-strong"
+            }
+          }
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{color.red.200}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-color-border-inverse-error"
             }
           }
         }

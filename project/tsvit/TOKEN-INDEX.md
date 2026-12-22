@@ -141,6 +141,9 @@ Generated from the JSON files in `tokens/`. The Figma collections are Color / Pr
 | color/text/content/placeholder | `--tsvit-color-text-content-placeholder` | color/neutral/600 | #666666 |
 | color/text/inverse/secondary | `--tsvit-color-text-inverse-secondary` | color/white-alpha/72 | #FFFFFFB8 |
 | color/text/inverse/disabled | `--tsvit-color-text-inverse-disabled` | color/white-alpha/56 | #FFFFFF8F |
+| color/text/inverse/error | `--tsvit-color-text-inverse-error` | color/red/100 | #FEE4E2 |
+| color/border/inverse/error | `--tsvit-color-border-inverse-error` | color/red/200 | #FECDCA |
+| color/bg/inverse/error | `--tsvit-color-bg-inverse-error` | color/red/100 | #FEE4E2 |
 | color/text/disabled/default | `--tsvit-color-text-disabled-default` | color/neutral/600 | #666666 |
 | color/text/link/default | `--tsvit-color-text-link-default` | color/wine/600 | #800020 |
 | color/text/link/hover | `--tsvit-color-text-link-hover` | color/wine/700 | #590419 |
@@ -172,6 +175,7 @@ Generated from the JSON files in `tokens/`. The Figma collections are Color / Pr
 | size/control/md | `--tsvit-size-control-md` | 40 | 40 |
 | size/control/lg | `--tsvit-size-control-lg` | 48 | 48 |
 | size/control/xl | `--tsvit-size-control-xl` | 56 | 56 |
+| size/control/multiline | `--tsvit-size-control-multiline` | 96 | 96 |
 | size/icon/sm | `--tsvit-size-icon-sm` | 16 | 16 |
 | size/icon/md | `--tsvit-size-icon-md` | 20 | 20 |
 | size/icon/lg | `--tsvit-size-icon-lg` | 24 | 24 |
@@ -571,3 +575,164 @@ Generated from the JSON files in `tokens/`. The Figma collections are Color / Pr
 | icon-button/size/small/icon | size/icon/sm |
 | button/gap | space/component/sm |
 | link/gap | space/component/xs |
+| field/bg/default | color/bg/surface/page |
+| field/bg/hover | color/bg/surface/page |
+| field/bg/focus | color/bg/surface/page |
+| field/bg/filled | color/bg/surface/page |
+| field/bg/disabled | color/bg/disabled/default |
+| field/bg/readonly | color/bg/surface/subtle |
+| field/bg/error | color/bg/surface/page |
+| field/border/default | color/border/neutral/default |
+| field/border/hover | color/border/neutral/strong |
+| field/border/focus | color/border/focus/default |
+| field/border/filled | color/border/neutral/default |
+| field/border/disabled | color/border/disabled/default |
+| field/border/readonly | color/border/neutral/subtle |
+| field/border/error | color/border/error/default |
+| field/text/default | color/text/content/placeholder |
+| field/text/hover | color/text/content/placeholder |
+| field/text/focus | color/text/content/primary |
+| field/text/filled | color/text/content/primary |
+| field/text/disabled | color/text/disabled/default |
+| field/text/readonly | color/text/content/primary |
+| field/text/error | color/text/content/primary |
+| field/label/default | color/text/content/primary |
+| field/label/hover | color/text/content/primary |
+| field/label/focus | color/text/content/primary |
+| field/label/filled | color/text/content/primary |
+| field/label/disabled | color/text/disabled/default |
+| field/label/readonly | color/text/content/primary |
+| field/label/error | color/text/content/primary |
+| field/helper/default | color/text/content/secondary |
+| field/helper/hover | color/text/content/secondary |
+| field/helper/focus | color/text/content/secondary |
+| field/helper/filled | color/text/content/secondary |
+| field/helper/disabled | color/text/disabled/default |
+| field/helper/readonly | color/text/content/secondary |
+| field/helper/error | color/text/error/default |
+| field/on-wine/bg/disabled | color/bg/inverse/subtle-hover |
+| field/on-wine/bg/readonly | color/bg/inverse/subtle |
+| field/on-wine/border/default | color/border/inverse/default |
+| field/on-wine/border/hover | color/border/inverse/strong |
+| field/on-wine/border/focus | color/border/focus/inverse |
+| field/on-wine/border/filled | color/border/inverse/default |
+| field/on-wine/border/disabled | color/border/inverse/subtle |
+| field/on-wine/border/readonly | color/border/inverse/subtle |
+| field/on-wine/border/error | color/border/inverse/error |
+| field/on-wine/text/default | color/text/inverse/secondary |
+| field/on-wine/text/hover | color/text/inverse/secondary |
+| field/on-wine/text/focus | color/text/inverse/default |
+| field/on-wine/text/filled | color/text/inverse/default |
+| field/on-wine/text/disabled | color/text/inverse/disabled |
+| field/on-wine/text/readonly | color/text/inverse/default |
+| field/on-wine/text/error | color/text/inverse/default |
+| field/on-wine/label/default | color/text/inverse/default |
+| field/on-wine/label/hover | color/text/inverse/default |
+| field/on-wine/label/focus | color/text/inverse/default |
+| field/on-wine/label/filled | color/text/inverse/default |
+| field/on-wine/label/disabled | color/text/inverse/disabled |
+| field/on-wine/label/readonly | color/text/inverse/default |
+| field/on-wine/label/error | color/text/inverse/default |
+| field/on-wine/helper/default | color/text/inverse/secondary |
+| field/on-wine/helper/hover | color/text/inverse/secondary |
+| field/on-wine/helper/focus | color/text/inverse/secondary |
+| field/on-wine/helper/filled | color/text/inverse/secondary |
+| field/on-wine/helper/disabled | color/text/inverse/disabled |
+| field/on-wine/helper/readonly | color/text/inverse/secondary |
+| field/on-wine/helper/error | color/text/inverse/error |
+| control/off/bg/default | color/bg/surface/page |
+| control/off/bg/hover | color/bg/neutral/subtle |
+| control/off/bg/pressed | color/bg/neutral/subtle-hover |
+| control/off/bg/disabled | color/bg/disabled/default |
+| control/off/bg/error | color/bg/surface/page |
+| control/off/border/default | color/border/neutral/strong |
+| control/off/border/hover | color/border/brand/strong |
+| control/off/border/pressed | color/border/brand/strong |
+| control/off/border/disabled | color/border/disabled/default |
+| control/off/border/error | color/border/error/default |
+| control/on/bg/default | color/bg/brand/solid |
+| control/on/bg/hover | color/bg/brand/solid-hover |
+| control/on/bg/pressed | color/bg/brand/solid-pressed |
+| control/on/bg/disabled | color/bg/disabled/default |
+| control/on/bg/error | color/bg/error/solid |
+| control/on/mark/default | color/icon/brand/on-solid |
+| control/on/mark/hover | color/icon/brand/on-solid |
+| control/on/mark/pressed | color/icon/brand/on-solid |
+| control/on/mark/disabled | color/text/disabled/default |
+| control/on/mark/error | color/icon/error/on-solid |
+| control/label/default | color/text/content/primary |
+| control/label/hover | color/text/content/primary |
+| control/label/pressed | color/text/content/primary |
+| control/label/disabled | color/text/disabled/default |
+| control/label/error | color/text/content/primary |
+| control/on-wine/off/bg/hover | color/bg/inverse/subtle |
+| control/on-wine/off/bg/pressed | color/bg/inverse/subtle-hover |
+| control/on-wine/off/bg/disabled | color/bg/inverse/subtle |
+| control/on-wine/off/border/default | color/border/inverse/default |
+| control/on-wine/off/border/hover | color/border/inverse/strong |
+| control/on-wine/off/border/pressed | color/border/inverse/strong |
+| control/on-wine/off/border/disabled | color/border/inverse/subtle |
+| control/on-wine/off/border/error | color/border/inverse/error |
+| control/on-wine/on/bg/default | color/bg/inverse/solid |
+| control/on-wine/on/bg/hover | color/bg/inverse/solid-hover |
+| control/on-wine/on/bg/pressed | color/bg/inverse/solid-pressed |
+| control/on-wine/on/bg/disabled | color/bg/inverse/subtle-pressed |
+| control/on-wine/on/bg/error | color/bg/inverse/error |
+| control/on-wine/on/mark/default | color/text/inverse/on-solid |
+| control/on-wine/on/mark/hover | color/text/inverse/on-solid |
+| control/on-wine/on/mark/pressed | color/text/inverse/on-solid |
+| control/on-wine/on/mark/disabled | color/text/inverse/disabled |
+| control/on-wine/on/mark/error | color/text/error/default |
+| control/on-wine/label/default | color/text/inverse/default |
+| control/on-wine/label/hover | color/text/inverse/default |
+| control/on-wine/label/pressed | color/text/inverse/default |
+| control/on-wine/label/disabled | color/text/inverse/disabled |
+| control/on-wine/label/error | color/text/inverse/default |
+| option/bg/default | color/bg/surface/page |
+| option/bg/hover | color/bg/neutral/subtle |
+| option/bg/pressed | color/bg/neutral/subtle-hover |
+| option/bg/selected | color/bg/brand/solid |
+| option/bg/disabled | color/bg/surface/page |
+| option/text/default | color/text/content/primary |
+| option/text/hover | color/text/content/primary |
+| option/text/pressed | color/text/content/primary |
+| option/text/selected | color/text/brand/on-solid |
+| option/text/disabled | color/text/disabled/default |
+| option/border/default | color/border/neutral/subtle |
+| option/border/hover | color/border/neutral/strong |
+| option/border/pressed | color/border/neutral/strong |
+| option/border/selected | color/border/brand/strong |
+| option/border/disabled | color/border/disabled/default |
+| option/on-wine/bg/hover | color/bg/inverse/subtle |
+| option/on-wine/bg/pressed | color/bg/inverse/subtle-hover |
+| option/on-wine/bg/selected | color/bg/inverse/solid |
+| option/on-wine/text/default | color/text/inverse/default |
+| option/on-wine/text/hover | color/text/inverse/default |
+| option/on-wine/text/pressed | color/text/inverse/default |
+| option/on-wine/text/selected | color/text/inverse/on-solid |
+| option/on-wine/text/disabled | color/text/inverse/disabled |
+| option/on-wine/border/default | color/border/inverse/subtle |
+| option/on-wine/border/hover | color/border/inverse/strong |
+| option/on-wine/border/pressed | color/border/inverse/strong |
+| option/on-wine/border/selected | color/border/inverse/strong |
+| option/on-wine/border/disabled | color/border/inverse/subtle |
+| panel/bg | color/bg/surface/raised |
+| panel/border | color/border/neutral/subtle |
+| field/focus/ring | color/border/focus/default |
+| field/focus/ring-inverse | color/border/focus/inverse |
+| field/size/large/height | size/control/xl |
+| field/size/large/padding-inline | space/component/lg |
+| field/size/large/icon | size/icon/md |
+| control/size/large/box | size/icon/lg |
+| field/size/medium/height | size/control/lg |
+| field/size/medium/padding-inline | space/component/md |
+| field/size/medium/icon | size/icon/md |
+| control/size/medium/box | size/icon/md |
+| field/size/small/height | size/control/md |
+| field/size/small/padding-inline | space/component/sm |
+| field/size/small/icon | size/icon/sm |
+| control/size/small/box | size/icon/sm |
+| field/gap | space/component/xs |
+| field/inner-gap | space/component/sm |
+| control/gap | space/component/sm |
+| field/size/textarea/height | size/control/multiline |

@@ -12,10 +12,10 @@ Reorganised on 2026-12-22 to the collection layout Khris showed.
 | Figma collection | JSON file | What is in it | Modes | Count |
 |---|---|---|---|---|
 | 🎨 Color / Primitive | `color-primitive` | Raw colour scales, hidden from pickers | Value | 67 |
-| 🎨 Color / Semantic | `color-semantic` | Colour roles | Light | 146 |
-| 📐 Spacing | `spacing` | Spacing, sizes, shape, grid, motion, layers | Mobile, Desktop | 92 |
+| 🎨 Color / Semantic | `color-semantic` | Colour roles | Light | 149 |
+| 📐 Spacing | `spacing` | Spacing, sizes, shape, grid, motion, layers | Mobile, Desktop | 93 |
 | 🔤 Typography | `typography` | Font values, text metrics, font per language | Mobile EN, Desktop EN, Mobile UA, Desktop UA | 115 |
-| 🧩 Components | not yet | Component tokens, added with each component group | Light | 0 |
+| 🧩 Components | `components` | Component tokens, added with each component group | Light | 316 |
 
 In Figma the raw values inside Spacing and Typography sit in a `primitive/` group. There are 105 text styles (`text-styles`), 3 elevation effect styles and 3 grid styles.
 
@@ -40,7 +40,7 @@ Proposed: all other colours, the four status families, all sizes and weights, sp
 | Check | Result |
 |---|---|
 | References between tokens | None missing |
-| Figma compared with the token definitions (420 variables, 105 text styles) | Identical names and references |
+| Figma compared with the token definitions (420 variables and 105 text styles at approval) | Identical names and references |
 | Contrast, 132 text and outline pairs | All pass (listed in `TOKEN-INDEX.md`) |
 | Colours on the Foundations page linked to variables | All |
 | Text on the Foundations page using a shared style | All |

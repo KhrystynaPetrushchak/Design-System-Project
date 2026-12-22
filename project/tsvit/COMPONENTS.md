@@ -7,7 +7,7 @@ Figma: "TSVIT DESIGN SYSTEM", page Components. Tokens: `tokens/components.tokens
 - A category section holds an overview frame (header, "All ... components" table: type, description, options and states), then one "<Name> — Spec" frame per component, stacked.
 - A spec frame: doc header (breadcrumb, title, description, chips) over a grid. Columns: Light and Wine backgrounds, each Medium, Small, Large. Rows: state, then style or type. Below: property combinations for every style and size on both backgrounds.
 
-## Category 1: Actions (waiting for approval)
+## Category 1: Actions (approved 2026-12-22)
 
 | Component | Styles | States | Variants | Options |
 |---|---|---|---|---|
@@ -30,3 +30,41 @@ Every style exists on light and on wine backgrounds. Heights: Large 56, Medium 4
 | Unlinked colours or unstyled text in the Actions section | None |
 | Text and icon contrast, 258 enabled variants | All pass |
 | Component tokens in Figma compared with JSON | Identical (155 tokens) |
+
+## Category 2: Inputs (waiting for approval)
+
+23 spec sheets and 1,065 variants in the Inputs section.
+
+| Component | Types | States | Variants |
+|---|---|---|---|
+| Text field | Input, Text area | Default, Hover, Focus, Filled, Disabled, Readonly, Error | 84 |
+| Password field | Hidden, Shown | same | 84 |
+| Number field, Search field | one each | same | 42 each |
+| Dropdown, Combobox, Date picker | one each | same plus Open | 48 each |
+| List item | Single, Multiple | Default, Hover, Pressed, Focus, Selected, Disabled | 72 |
+| Day cell | Day | plus Today, Range middle, Outside | 54 |
+| Dropdown list, Search results, Calendar | panels | item counts, loading, empty, range | 4, 3, 2 |
+| Checkbox | Unchecked, Checked, Indeterminate | Default, Hover, Pressed, Focus, Disabled, Error | 108 |
+| Radio button, Switch | Off, On | same | 72 each |
+| Size option, Segment | one each | Default, Hover, Pressed, Focus, Selected, Disabled | 36 each |
+| Size selector, Segmented control | groups | default, selected, error; 2 to 4 items | 3 each |
+| Slider | Single, Range | Default, Hover, Pressed, Focus, Disabled | 60 |
+| Quantity stepper | Min, Middle, Max | same | 90 |
+| File upload | Drop zone | Default, Hover, Focus, Dragging, Disabled, Error | 36 |
+| File item | File | Uploading, Uploaded, Error | 18 |
+
+### For implementation
+- Every field has a visible label, tied to its helper and error text.
+- Errors use an icon and words, not colour alone. An out of stock size is struck through.
+- Controls smaller than 44px need a 44px hit area in code.
+- Dropdown, combobox and date picker close on Escape and support arrow keys.
+- Size labels XS to XL are placeholders until the size chart arrives.
+
+### Checks run
+| Check | Result |
+|---|---|
+| Unlinked colours or unstyled text in the Inputs section | None |
+| Text contrast, 1,723 enabled text layers | All 4.5:1 or higher |
+| Component tokens in Figma compared with JSON | Identical (316 tokens) |
+
+Icon and border contrast and keyboard behaviour are not tested yet. The last is for Storybook.
