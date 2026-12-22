@@ -3757,5 +3757,699 @@
         }
       }
     }
+  },
+  "card": {
+    "title": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.text.content.primary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-title-default"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.text.disabled.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-title-disabled"
+          }
+        }
+      }
+    },
+    "meta": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.text.content.secondary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-meta-default"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.text.disabled.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-meta-disabled"
+          }
+        }
+      }
+    },
+    "media": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.bg.surface.product}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-media-default"
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.border.neutral.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-border-default"
+          }
+        }
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.border.neutral.strong}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-border-hover"
+          }
+        }
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.border.brand.strong}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-card-border-selected"
+          }
+        }
+      }
+    },
+    "on-wine": {
+      "title": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-title-default"
+            }
+          }
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.text.inverse.disabled}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-title-disabled"
+            }
+          }
+        }
+      },
+      "meta": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.text.inverse.secondary}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-meta-default"
+            }
+          }
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.text.inverse.disabled}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-meta-disabled"
+            }
+          }
+        }
+      },
+      "media": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-media-default"
+            }
+          }
+        }
+      },
+      "border": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.border.inverse.subtle}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-border-default"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.border.inverse.strong}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-border-hover"
+            }
+          }
+        },
+        "selected": {
+          "$type": "color",
+          "$value": "{color.border.inverse.strong}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-card-on-wine-border-selected"
+            }
+          }
+        }
+      }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.component.sm}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-card-gap"
+        }
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.component.md}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-card-padding"
+        }
+      }
+    }
+  },
+  "price": {
+    "default": {
+      "$type": "color",
+      "$value": "{color.text.content.primary}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-price-default"
+        }
+      }
+    },
+    "sale": {
+      "$type": "color",
+      "$value": "{color.text.brand.default}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-price-sale"
+        }
+      }
+    },
+    "old": {
+      "$type": "color",
+      "$value": "{color.text.content.secondary}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-price-old"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.text.disabled.default}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-price-disabled"
+        }
+      }
+    },
+    "on-wine": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.text.inverse.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-price-on-wine-default"
+          }
+        }
+      },
+      "sale": {
+        "$type": "color",
+        "$value": "{color.text.inverse.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-price-on-wine-sale"
+          }
+        }
+      },
+      "old": {
+        "$type": "color",
+        "$value": "{color.text.inverse.secondary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-price-on-wine-old"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.text.inverse.disabled}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-price-on-wine-disabled"
+          }
+        }
+      }
+    }
+  },
+  "badge": {
+    "new": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.brand.solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-new-bg"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand.on-solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-new-text"
+          }
+        }
+      }
+    },
+    "sale": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.brand.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-sale-bg"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-sale-text"
+          }
+        }
+      }
+    },
+    "neutral": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.neutral.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-neutral-bg"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.content.primary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-neutral-text"
+          }
+        }
+      }
+    },
+    "sold-out": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.disabled.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-sold-out-bg"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.neutral.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-badge-sold-out-text"
+          }
+        }
+      }
+    },
+    "on-wine": {
+      "new": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.solid}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-new-bg"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.on-solid}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-new-text"
+            }
+          }
+        }
+      },
+      "sale": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle-hover}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-sale-bg"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-sale-text"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-neutral-bg"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-neutral-text"
+            }
+          }
+        }
+      },
+      "sold-out": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-sold-out-bg"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.secondary}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-badge-on-wine-sold-out-text"
+            }
+          }
+        }
+      }
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.component.sm}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-badge-padding-inline"
+        }
+      }
+    },
+    "padding-block": {
+      "$type": "dimension",
+      "$value": "{space.component.2xs}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-badge-padding-block"
+        }
+      }
+    }
+  },
+  "avatar": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.bg.brand.subtle}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-avatar-bg"
+        }
+      }
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.brand.default}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-avatar-text"
+        }
+      }
+    },
+    "on-wine": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.inverse.solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-avatar-on-wine-bg"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.inverse.on-solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-avatar-on-wine-text"
+          }
+        }
+      }
+    }
+  },
+  "skeleton": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.bg.neutral.subtle-hover}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-skeleton-bg"
+        }
+      }
+    },
+    "on-wine": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.inverse.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-skeleton-on-wine-bg"
+          }
+        }
+      }
+    }
+  },
+  "accordion": {
+    "title": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.text.content.primary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-title-default"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.text.disabled.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-title-disabled"
+          }
+        }
+      }
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{color.text.content.secondary}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-accordion-body"
+        }
+      }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border.neutral.subtle}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-accordion-border"
+        }
+      }
+    },
+    "bg": {
+      "hover": {
+        "$type": "color",
+        "$value": "{color.bg.neutral.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-bg-hover"
+          }
+        }
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{color.bg.neutral.subtle-hover}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-bg-pressed"
+          }
+        }
+      }
+    },
+    "on-wine": {
+      "title": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-accordion-on-wine-title-default"
+            }
+          }
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.text.inverse.disabled}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-accordion-on-wine-title-disabled"
+            }
+          }
+        }
+      },
+      "body": {
+        "$type": "color",
+        "$value": "{color.text.inverse.secondary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-on-wine-body"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.inverse.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-accordion-on-wine-border"
+          }
+        }
+      },
+      "bg": {
+        "hover": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-accordion-on-wine-bg-hover"
+            }
+          }
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle-hover}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-accordion-on-wine-bg-pressed"
+            }
+          }
+        }
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.component.lg}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-accordion-padding"
+        }
+      }
+    }
   }
 }

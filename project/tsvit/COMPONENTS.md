@@ -69,7 +69,7 @@ Every style exists on light and on wine backgrounds. Heights: Large 56, Medium 4
 
 Icon and border contrast and keyboard behaviour are not tested yet. The last is for Storybook.
 
-## Category 3: Navigation (waiting for approval)
+## Category 3: Navigation (approved 2026-12-22)
 
 16 spec sheets and 508 variants in the Navigation section.
 
@@ -99,3 +99,29 @@ Destination names and footer links are Proposed. The no returns notice comes fro
 | Component tokens in Figma compared with JSON | Identical (351 tokens) |
 
 Icon and border contrast and keyboard behaviour are not tested yet.
+
+## Category 4: Product and content (waiting for approval)
+
+11 spec sheets and 260 variants.
+
+| Component | Types | States or variants |
+|---|---|---|
+| Product card | Set | Default, Hover, Pressed, Focus, Disabled (sold out), Loading |
+| Gift certificate card | Certificate | Default, Hover, Pressed, Focus, Selected, Disabled |
+| Price | Regular, Sale, From | Default, Disabled |
+| Badge | New, Sale, Neutral, Sold out | Default |
+| Accordion item | Closed, Open | Default, Hover, Pressed, Focus, Disabled |
+| Avatar, Skeleton | Initials/Icon; Text/Image/Card | Default, Hover, Focus; Default |
+| Hero banner, Order steps, Image gallery | Desktop, Mobile | Light, Wine |
+| Accordion | stack | Light, Wine |
+
+Prices, amounts, photos and hero wording are placeholders or proposals. Order steps follow the brand's published ordering rules.
+
+Space Grotesk has no hryvnia sign, so prices are written with UAH.
+
+### Checks run
+| Check | Result |
+|---|---|
+| Unlinked colours or unstyled text in the section | None |
+| Text contrast, 338 enabled text layers | All 4.5:1 or higher |
+| Component tokens in Figma compared with JSON | Identical (414 tokens) |
