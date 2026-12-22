@@ -1,18 +1,19 @@
 # Project State — TSVIT Lingerie
 
 - Project: TSVIT Lingerie
-- Current phase: Storybook implementation, all 5 batches built, waiting for owner review of batch 5 (batches 2 to 4 approved; calendar day size on 360 accepted by owner)
+- Current phase: complete (Gate 6 approved 2026-12-22); kept on the `projects` branch
 - Selected platforms: Web Mobile first, Web Desktop
 - Theme scope: one light theme with wine-red sections
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: React 19, TypeScript 5.9, Vite 8, Storybook 11 (see `STORYBOOK-PLAN.md`)
-- Current gate: review of Storybook batch 5, then Gate 6 (final release)
-- Next permitted action: owner reviews batch 5, then Gate 6. Manual phone and screen reader testing was removed as a step by the owner (2026-12-22); it was not done.
+- Current gate: none
+- Next permitted action: changes go through the change control in `WORKFLOW.md`. Publishing or deploying needs a separate approval.
+- Not done: testing on real phones and with screen readers (removed as a step by the owner).
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.
 - Purpose: online shop. Breadth: Core. Languages: Ukrainian and English.
-- Work in progress is kept on the `drafts` branch.
+- Work in progress is kept on `drafts`; this finished project is on `projects`.
 
 ## Open questions
 1. Sizes and size chart
@@ -40,4 +41,4 @@ See `DISCOVERY.md`, `RESEARCH.md`, `FOUNDATIONS.md`, `SOURCE-REGISTER.md`, `DECI
 | Components: Checkout and account | Approved | Khris | 2026-12-22 | Owner message |
 | Final Figma | Approved | Khris | 2026-12-22 | Decision card |
 | Storybook plan | Approved | Khris | 2026-12-22 | Decision card |
-| Storybook final | Pending | | | |
+| Storybook final | Approved | Khris | 2026-12-22 | Owner message |

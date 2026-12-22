@@ -3,7 +3,7 @@
 React components and Storybook for the TSVIT Lingerie design system. Version 0.1.0, private.
 
 Status: all 5 batches built (tokens, icons, actions, inputs, navigation, product and content,
-feedback, checkout and account). Waiting for the owner's final review; not published or deployed. Plan: `../STORYBOOK-PLAN.md`.
+feedback, checkout and account). Approved by the owner on 2026-12-22; not published or deployed. Plan: `../STORYBOOK-PLAN.md`.
 
 ## Run
 

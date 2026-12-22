@@ -28,3 +28,5 @@
 | D24 | Handoff page rebuilt as one sheet per component | Requested | Owner message and example | Khris | 2026-12-22 | Handoff page |
 | D25 | Final Figma file approved (Gate 4) | Approved | Owner decision card | Khris | 2026-12-22 | Figma file |
 | D26 | Storybook plan approved (Gate 5) | Approved | Owner decision card | Khris | 2026-12-22 | library/ |
+| D27 | Manual phone and screen reader testing is not a step | Decided | Owner message | Khris | 2026-12-22 | Rules on main |
+| D28 | Storybook approved (Gate 6); project moved to `projects`, nothing published | Approved | Owner message | Khris | 2026-12-22 | library/ |
