@@ -3,7 +3,7 @@
 Figma: "TSVIT DESIGN SYSTEM", page Components. Tokens: `tokens/components.tokens.json`.
 
 ## Layout standard (from Khris's example, 2026-12-22)
-- Components page: one Figma section per category (Actions, Inputs, ...). Each component sits in its category, for example dropdowns under Inputs.
+- Components page: each component sits in the group of its category, for example dropdowns under Inputs.
 - One left to right row: one section per group, top aligned, 200 apart, each with a title banner above its stacked "<Name> — Spec" frames. Overview table frames are kept but hidden (owner example, 2026-12-22).
 - Banners and spec frames are 2408 wide; section padding and the gap between frames are 80.
 - The main generator docs still describe the earlier rows with overview tables; update them when the owner is happy with this layout.
