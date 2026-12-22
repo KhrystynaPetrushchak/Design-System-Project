@@ -112,3 +112,12 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 74. Testing on real phones or with screen readers is not a required step or approval gate. Do it only when the owner asks for it.
 75. Emulation, automated accessibility scans and simulated screen readers are not real-device or screen-reader tests. Never report them as such.
 76. When nobody ran those tests, the final report says in one line that real devices and screen readers were not tested.
+
+## K. Repository and branches
+
+77. `main` holds only the framework documents. Work in progress is kept on `drafts`. A finished and finally approved project is moved to `projects` and removed from `drafts`. Do not create other branches unless the owner asks.
+78. Keep each project in its own folder, `project/<name>/`. Never put records or files directly in `project/`.
+79. Create a file only when it has real content. Do not commit blank templates or placeholder files; reusable templates belong in `templates/`.
+80. Never commit files that tools generate: installed packages, build output, generated token CSS, lock files of running tools (for example `storybook.lock`), logs, caches, `.env` files. Add the matching `.gitignore` entry before the first commit of a project.
+81. Before every commit and again before moving a project to `projects`, list the files being added and remove anything that rule 79 or 80 excludes.
+82. After the framework documents change on `main`, merge `main` into `drafts` and `projects`, so work never follows old rules. Remove leftover build files before switching or moving project folders.

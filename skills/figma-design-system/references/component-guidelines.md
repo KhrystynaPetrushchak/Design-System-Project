@@ -93,4 +93,4 @@ Each section contains:
 
 ## Omission reporting
 
-Do not create `Not Applicable` components. In `project/OMITTED-COMPONENTS.md`, list each assessed category/component not created and explain why. Show this list to the owner before research approval. Omit only what they agree to.
+Do not create `Not Applicable` components. In `project/<name>/OMITTED-COMPONENTS.md`, list each assessed category/component not created and explain why. Show this list to the owner before research approval. Omit only what they agree to.
