@@ -1,6 +1,6 @@
 # Foundations — TSVIT Lingerie (version 0.2)
 
-Status: submitted for Gate 3 approval, 2026-12-22. Version 0.1 was returned with changes: incomplete colour scales, no status colours, incomplete text system, tokens hard to track.
+Status: approved by Khris at Gate 3, 2026-12-22. Version 0.1 was returned with changes: incomplete colour scales, no status colours, incomplete text system, tokens hard to track.
 
 - Canonical tokens: `tokens/*.tokens.json`
 - Lookup table of every semantic token: `TOKEN-INDEX.md`

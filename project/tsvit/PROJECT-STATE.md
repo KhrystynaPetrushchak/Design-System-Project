@@ -1,13 +1,13 @@
 # Project State — TSVIT Lingerie
 
 - Project: TSVIT Lingerie
-- Current phase: Phase 3, Foundations
+- Current phase: Phase 4, Components (category 1: Actions)
 - Selected platforms: Web Mobile first, Web Desktop
 - Theme scope: one light theme with wine-red sections
 - Figma destination: "TSVIT DESIGN SYSTEM", Personal team (created 2026-12-22)
 - Approved frontend stack: Unknown
-- Current gate: Gate 3, Foundations approval
-- Next permitted action: wait for the owner to approve Foundations. No components before that.
+- Current gate: Component category 1, Actions
+- Next permitted action: wait for the owner to approve Actions before the next category.
 
 ## Confirmed requirements
 - The design system is based on the TSVIT Instagram account.
@@ -31,7 +31,7 @@ See `DISCOVERY.md`, `RESEARCH.md`, `FOUNDATIONS.md`, `SOURCE-REGISTER.md`, `DECI
 |---|---|---|---|---|
 | Discovery | Approved | Khris | 2026-12-22 | Decision card |
 | Research | Approved | Khris | 2026-12-22 | Decision card |
-| Foundations | Pending | | | v0.1 returned with changes; v0.2 submitted 2026-12-22 |
+| Foundations | Approved | Khris | 2026-12-22 | Decision card, v0.2 |
 | Component categories | Pending | | | |
 | Final Figma | Pending | | | |
 | Storybook plan | Pending | | | |
