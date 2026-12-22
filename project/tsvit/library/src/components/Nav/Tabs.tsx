@@ -1,4 +1,11 @@
-import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import {
+  useId,
+  useRef,
+  useState,
+  type ButtonHTMLAttributes,
+  type KeyboardEvent,
+  type ReactNode,
+} from 'react';
 import { cx, type Size, type Surface } from '../classes';
 import { surfaceClass } from './NavItem';
 import styles from './Nav.module.css';
@@ -18,6 +25,30 @@ export interface TabsProps {
   onChange?: (value: string) => void;
   size?: Size;
   surface?: Surface;
+}
+
+export interface TabProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> {
+  label: string;
+  count?: number;
+  selected?: boolean;
+  size?: Size;
+}
+
+/** One tab. Use it through Tabs, which handles the keyboard and the panels. */
+export function Tab({ label, count, selected = false, size = 'medium', ...rest }: TabProps) {
+  return (
+    <button
+      {...rest}
+      type="button"
+      role="tab"
+      aria-selected={selected}
+      tabIndex={selected ? 0 : -1}
+      className={cx(styles.item, styles.under, styles[size], `tsvit-text-label-${size}-medium`)}
+    >
+      {label}
+      {count !== undefined && <span className="tsvit-text-body-b5-regular">{count}</span>}
+    </button>
+  );
 }
 
 export function Tabs({
@@ -58,28 +89,17 @@ export function Tabs({
     <div className={surfaceClass(surface)}>
       <div ref={list} role="tablist" aria-label={label} className={cx(styles.bar, styles.tablist)}>
         {items.map((item) => (
-          <button
+          <Tab
             key={item.value}
             id={`${id}-tab-${item.value}`}
-            type="button"
-            role="tab"
-            aria-selected={item.value === value}
             aria-controls={`${id}-panel-${item.value}`}
-            tabIndex={item.value === value ? 0 : -1}
-            className={cx(
-              styles.item,
-              styles.under,
-              styles[size],
-              `tsvit-text-label-${size}-medium`,
-            )}
+            label={item.label}
+            {...(item.count !== undefined && { count: item.count })}
+            selected={item.value === value}
+            size={size}
             onClick={() => select(item.value)}
             onKeyDown={onKeyDown}
-          >
-            {item.label}
-            {item.count !== undefined && (
-              <span className="tsvit-text-body-b5-regular">{item.count}</span>
-            )}
-          </button>
+          />
         ))}
       </div>
       {items.map((item) => (
