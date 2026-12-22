@@ -127,7 +127,7 @@ Space Grotesk has no hryvnia sign, so prices are written with UAH.
 | Text contrast, 338 enabled text layers | All 4.5:1 or higher |
 | Component tokens in Figma compared with JSON | Identical (414 tokens) |
 
-## Category 5: Feedback and overlays (waiting for approval)
+## Category 5: Feedback and overlays (approved 2026-12-22)
 
 7 spec sheets and 110 variants: Basket drawer, Dialog (size guide, confirm), Bag item, Notice, Empty state, Popover, Tooltip.
 
@@ -143,3 +143,23 @@ Messages and wording are proposals. Size table values wait for the owner's size 
 | Unlinked colours or unstyled text | None |
 | Text contrast, 284 enabled text layers | All 4.5:1 or higher |
 | Component tokens in Figma compared with JSON | Identical (444 tokens) |
+
+## Category 6: Checkout and account (waiting for approval)
+
+5 spec sheets: Checkout stepper, Checkout step, Card payment form, Account pages (sign in, register, reset password, profile, orders), Order row.
+
+Card payment and accounts are proposals: the shop evidence shows bank transfer only and no accounts.
+
+### For implementation
+- Card fields come from the payment provider; card data never touches the shop's own server.
+- The stepper marks the current step with `aria-current="step"`.
+
+## Whole page check (2026-12-22)
+| Check | Result |
+|---|---|
+| Spec sheets and variants | 65 and 2,371 |
+| Unlinked colours or unstyled text | None |
+| Text contrast, 3,599 enabled text layers | All 4.5:1 or higher |
+| Component tokens in Figma compared with JSON | Identical (481 tokens) |
+
+Icon and border contrast, keyboard behaviour and screen readers are not tested yet.

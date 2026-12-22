@@ -21,3 +21,4 @@
 | D17 | Navigation components approved | Approved | Owner decision card | Khris | 2026-12-22 | Navigation section |
 | D18 | Product and content components approved | Approved | Owner decision card | Khris | 2026-12-22 | Product and content section |
 | D19 | Long category sections split into small sections on the same page | Approved | Owner message and decision card | Khris | 2026-12-22 | Components page |
+| D20 | Feedback and overlays components approved | Approved | Owner decision card | Khris | 2026-12-22 | Feedback sections |

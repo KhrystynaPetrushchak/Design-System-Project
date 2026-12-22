@@ -4771,5 +4771,397 @@
         }
       }
     }
+  },
+  "step": {
+    "upcoming": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.surface.page}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-upcoming-bg"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.neutral.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-upcoming-border"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.content.secondary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-upcoming-text"
+          }
+        }
+      },
+      "label": {
+        "$type": "color",
+        "$value": "{color.text.content.secondary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-upcoming-label"
+          }
+        }
+      }
+    },
+    "current": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.brand.solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-current-bg"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.brand.strong}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-current-border"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand.on-solid}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-current-text"
+          }
+        }
+      },
+      "label": {
+        "$type": "color",
+        "$value": "{color.text.content.primary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-current-label"
+          }
+        }
+      }
+    },
+    "complete": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.brand.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-complete-bg"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.brand.strong}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-complete-border"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-complete-text"
+          }
+        }
+      },
+      "label": {
+        "$type": "color",
+        "$value": "{color.text.content.primary}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-complete-label"
+          }
+        }
+      }
+    },
+    "error": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.bg.error.subtle}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-error-bg"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.error.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-error-border"
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.error.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-error-text"
+          }
+        }
+      },
+      "label": {
+        "$type": "color",
+        "$value": "{color.text.error.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-error-label"
+          }
+        }
+      }
+    },
+    "on-wine": {
+      "upcoming": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.surface.brand}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-upcoming-bg"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.border.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-upcoming-border"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.secondary}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-upcoming-text"
+            }
+          }
+        },
+        "label": {
+          "$type": "color",
+          "$value": "{color.text.inverse.secondary}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-upcoming-label"
+            }
+          }
+        }
+      },
+      "current": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.solid}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-current-bg"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.border.inverse.strong}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-current-border"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.on-solid}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-current-text"
+            }
+          }
+        },
+        "label": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-current-label"
+            }
+          }
+        }
+      },
+      "complete": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.inverse.subtle-hover}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-complete-bg"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.border.inverse.strong}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-complete-border"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-complete-text"
+            }
+          }
+        },
+        "label": {
+          "$type": "color",
+          "$value": "{color.text.inverse.default}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-complete-label"
+            }
+          }
+        }
+      },
+      "error": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.bg.surface.brand}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-error-bg"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.border.inverse.error}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-error-border"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text.inverse.error}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-error-text"
+            }
+          }
+        },
+        "label": {
+          "$type": "color",
+          "$value": "{color.text.inverse.error}",
+          "$extensions": {
+            "tsvit.meta": {
+              "status": "Proposed",
+              "css": "--tsvit-step-on-wine-error-label"
+            }
+          }
+        }
+      },
+      "line": {
+        "$type": "color",
+        "$value": "{color.border.inverse.default}",
+        "$extensions": {
+          "tsvit.meta": {
+            "status": "Proposed",
+            "css": "--tsvit-step-on-wine-line"
+          }
+        }
+      }
+    },
+    "line": {
+      "$type": "color",
+      "$value": "{color.border.neutral.default}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-step-line"
+        }
+      }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.component.sm}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-step-gap"
+        }
+      }
+    }
+  },
+  "form": {
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.component.lg}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-form-gap"
+        }
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.component.xl}",
+      "$extensions": {
+        "tsvit.meta": {
+          "status": "Proposed",
+          "css": "--tsvit-form-padding"
+        }
+      }
+    }
   }
 }
