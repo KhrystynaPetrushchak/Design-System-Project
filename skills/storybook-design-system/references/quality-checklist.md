@@ -36,7 +36,7 @@
 - [ ] Accessibility checks performed and limitations recorded.
 - [ ] Responsive checks performed.
 - [ ] Code compared with Figma by measured values.
-- [ ] Real phone and screen reader tests run from `templates/DEVICE-TESTING.md`, or each unrun item reported as untested.
+- [ ] The final report says whether real phones and screen readers were tested (optional, not a gate).
 
 ## Delivery
 - [ ] Local run/install instructions.

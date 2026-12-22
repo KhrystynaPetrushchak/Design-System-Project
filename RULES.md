@@ -109,6 +109,6 @@ These rules override convenience, speed, and aesthetic preference. If two rules 
 
 72. Check Figma in detail before every approval gate, following `skills/figma-design-system/references/verification.md`: every component, variant and state, by script for values and by screenshot for appearance. Sampling is not enough.
 73. Compare code with Figma by measured values (size, spacing, colour, type, border), not by eye.
-74. Components must be tested on real phones and with real screen readers before the Storybook final approval gate, using `templates/DEVICE-TESTING.md`.
+74. Testing on real phones or with screen readers is not a required step or approval gate. Do it only when the owner asks for it.
 75. Emulation, automated accessibility scans and simulated screen readers are not real-device or screen-reader tests. Never report them as such.
-76. If the agent cannot reach real devices or screen readers, it prepares the filled-in checklist, the owner (or a named tester) runs it by hand, and the agent records the results. Every item nobody ran is reported as untested.
+76. When nobody ran those tests, the final report says in one line that real devices and screen readers were not tested.

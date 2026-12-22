@@ -26,4 +26,4 @@ Automated tools do not replace manual review. Report tool versions, commands, re
 
 ## Real devices and screen readers
 
-Required before the final Storybook approval (RULES.md rules 73 to 76). Use `templates/DEVICE-TESTING.md`. A cloud session has no physical phone or screen reader: prepare the checklist and a build the tester can open, ask the owner to run it, and record the results. Making that build reachable from a phone is a deployment and needs approval; running Storybook on the tester's computer and opening it over the local network does not publish anything.
+Not a required step (RULES.md rules 74 to 76). Run these tests only when the owner asks. Otherwise state that real devices and screen readers were not tested, and never present emulation or automated scans as such tests.

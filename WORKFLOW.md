@@ -171,7 +171,7 @@ Obtain explicit approval for framework, language, package manager, architecture,
 - Report skipped tests and why.
 
 ### Gate 6 — Storybook final approval
-Real phone and screen reader results (`templates/DEVICE-TESTING.md`) are part of this package; unrun items are listed as untested.
+Real phone and screen reader testing is not required (RULES.md rules 74 to 76); if it was not done, say so in this package.
 
 Present implementation summary, Storybook access/run instructions, QA results, deviations, known limitations, and release readiness. Obtain explicit approval.
 
