@@ -85,4 +85,6 @@ Evidence: V = seen in TSVIT material, P = proposed because a shop needs it.
 | 4. Product and content | Product card, price, badge, hero banner, step block, accordion, image gallery | V for product card style, hero, step block; P for the rest |
 | 5. Feedback and overlays | Basket drawer, dialog (size guide), notice message, empty state | P |
 
-24 components. Each category needs separate owner approval. Omissions are in `OMITTED-COMPONENTS.md`.
+Added by Khris on 2026-12-22 (23, all Proposed: the shop evidence does not show them): search field and results; card payment form; tabs, breadcrumbs, pagination, sidebar, bottom tab bar; account pages, password field; checkout stepper; switch, slider, segmented control, date picker, file upload, number field, combobox; textarea; skeleton loading; avatar, tooltip, popover; gift certificate card.
+
+47 components in total. Each category needs separate owner approval. Omissions are in `OMITTED-COMPONENTS.md`.

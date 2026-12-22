@@ -12,3 +12,4 @@
 | D8 | Research and the list of 24 components approved (Gate 2) | Approved | Owner decision card | Khris | 2026-12-22 | Component scope |
 | D9 | Foundations v0.1 returned: full colour scales, status colours, full text system and a clear token structure are required | Approved | Owner feedback and reference screenshot | Khris | 2026-12-22 | Foundations, generator docs |
 | D10 | Figma variables grouped as Color / Primitive, Color / Semantic, Spacing, Typography, Components; Collection text styles removed | Approved | Owner message and screenshot | Khris | 2026-12-22 | Tokens, typography |
+| D11 | 23 previously omitted components added to the scope (47 in total) | Approved | Owner message | Khris | 2026-12-22 | Component scope |
