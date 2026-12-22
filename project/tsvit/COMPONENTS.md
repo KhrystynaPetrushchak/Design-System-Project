@@ -145,7 +145,7 @@ Messages and wording are proposals. Size table values wait for the owner's size 
 | Text contrast, 284 enabled text layers | All 4.5:1 or higher |
 | Component tokens in Figma compared with JSON | Identical (444 tokens) |
 
-## Category 6: Checkout and account (waiting for approval)
+## Category 6: Checkout and account (approved 2026-12-22)
 
 5 spec sheets: Checkout stepper, Checkout step, Card payment form, Account pages (sign in, register, reset password, profile, orders), Order row.
 
